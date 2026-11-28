@@ -31,11 +31,11 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 
 1. 阅读新的 `attack_logs` 材料和 `3.3 Ghost Protocol` 法典。安装适配 `D4RK/B1N` 的 `D-Badger v2.2`。
 2. 先连接 `B43274N` 并取得该节点访问，再在地图搜索游戏地址 `854.266.7.3`，按 Enter 发现 `B43273N`。再取得后者访问，下载并打开 `chat_fragments.txt`。社区称此动作触发与 Unknown 的新对话。
-3. 回 `B43274N` 下载、打开并解密 `blackbox.log`，继续与 Unknown 对话。社区记录约四小时等待；以实际触发和计时为准。
+3. 回 `B43274N` 下载 `blackbox.log`。准备好图案后再双击桌面文件，双击即进入计时挑战。跟 Unknown 谈妥交换后打开可读日志，发送坐标回复。收到确认后，`Hints` 实测显示碎片带搜索已开始。社区记录等待约四小时。
 4. 核对 `5CRYPt0L 0J` 的实际获取途径与装机条件。装备后重新打开桌面的攻击日志，检查实际文件扩展名并完成解密。
 5. 在 `CEDRT Work Chat` 向 Chris 汇报，再找 Aurana，最后进入 **Chris 的私聊**，直到 303 和个人无人机装配入口出现。
 
-本仓库已实测部分地图路线和目标的 12 点防御，但未取得目标文件，详见[实测 302](story.md#302-ghost-protocol)。官方 2026-07-15 公告确认有任务专用路线，不能把旧版任意连接或普通中转当成永久充分条件。
+已实测东区替代路线、两个剧情文件和坐标交付。官方 2026-07-15 公告确认有任务专用路线。[302 Ghost Protocol](story.md#302-ghost-protocol) · [Ghost Protocol suite](story.md#ghost-protocol-suite)
 
 `Koute_Secure_Hub` 是剧情材料里的线索，已有实测把它作为网页地址会失败。社区市场归档把专用解密套件列在 BMI-ZEN，长攻略旧记录称在 D4RK 上架。先查看当轮任务对话和实际市场，缺少入口时记清具体节点和 UI 条件，避免反复输入相同名称。
 
@@ -114,13 +114,13 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 | --- | --- | --- |
 | D-Badger v2.2 | Home CRL 4.0，实测曾报价 28,290 CR；用于 D4RK/B1N | GPU、显存、CPU、目标实际防御及安装后强度 |
 | Force Recon 13D + Quartz 28-BR | 实测曾报价 30,935 + 19,895 CR；与 D-Badger 合计 79,120 CR | 新 GPU 与 CPU 合计功耗、软件最紧缺资源、现金余量 |
-| 5CRYPt0L 0J | 社区目录 BMI-ZEN、等级 3、108,550 CR，旧攻略另称 D4RK | 当轮任务获取渠道、库存、市场等级、`.JJQV` 兼容与资源 |
+| 5CRYPt0L 0J | 实测 Unknown 收到交换所需坐标。社区目录列 BMI-ZEN、等级 3、108,550 CR | 先查回信和套件交付，购买时复核市场库存、等级、`.JJQV` 兼容与资源 |
 | Porter-triX lr8 | 社区 USOL 等级 3、74,760 CR；303 许可证路线 | USOL 自身可靠度、RM7-A2ES 当前访问和兼容性，是否已有更省的有效入口 |
 | Screener Pro r10 | 社区 USOL 等级 1、41,160 CR，支持 D4RK/B1N 搜索 | 确实需要隐藏材料，且物品路线总成本优于现金替代 |
 | 专家、雇佣槽、合同 | 黑账与扩仓涉及不同入口 | 各自真实解锁条件、一次性与重复费用、剩余槽位及目的地 |
 | 无人机物品 | 见[保留数量](drone.md#materials-to-reserve) | 物品是否可用于后续阶段、当前库存、交付后是否需额外再留一件 |
 
-D-Badger 详情提到操作许可，但本次检索**没有找到必须另买某张许可证的可靠步骤**。把它记为待核对项；以购买、安装和使用时的明确 UI 拒绝为依据，不能永远把商品文案推断成已证实的锁。
+D-Badger 商品详情提到操作许可。实测使用表中配装可直接完成 `B43273N` 的工具挑战并读取剧情材料。
 
 购买和换装时参考[实测配装](story.md#d-badger-loadout-check)。有用的最小正常界面验证可在已获授权的 CR 范围内推进，随后记录实装结果；估算值始终保留“估算”标签。
 
@@ -154,6 +154,7 @@ D-Badger 详情提到操作许可，但本次检索**没有找到必须另买某
 | --- | --- |
 | [社区长攻略](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit) | 302～305、黑账、仓库、Fragile deal、月度和新闻步骤；混有旧版实验记录和截图缺文 |
 | [Ghost Protocol 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.vh3ngi1ndtdm) | 302 文件顺序及约四小时等待 |
+| [社区游戏提示存档](https://github.com/3ncy/cor3/blob/main/hints.md#15th-july) | 交叉核对 302 交坐标和碎片带搜索的先后顺序，2026-11-29 复查 |
 | [Black Ledger 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.gyzqjjair1gj) | 专家、额外槽、首趟失败和精英路线 |
 | [Wings of Mars 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.aqzh3cai0sz0) | 15 阶段和物品/CR 替代；忽略下半部“曾误放出、尚未开放”的历史描述 |
 | [社区原始市场归档](https://github.com/3ncy/cor3/blob/main/Market/README.md) | 软件、类型、区域等级和历史价格；不代表实时库存 |
@@ -168,4 +169,4 @@ D-Badger 详情提到操作许可，但本次检索**没有找到必须另买某
 | [官方 2026-11-17 折扣同步](https://x.com/fragorder/status/2122728823322214613) | 登录关联账号后自动应用符合条件的等级折扣 |
 | [等级资料](https://fragointel.com/cor3-ranks)、[剧情概览](https://fragointel.com/cor3) | 独立交叉检查；不能替代玩家等级面板和结算 |
 
-还未查清：D-Badger 是否有独立许可流程、解密套件当前最便宜的任务获取渠道、额外雇佣槽和部分合同的当前费用、无人机各阶段现版精确计时、所有剧情路由当前如何开放。下一轮需要对这些做有目的的界面验证，成功后把相应条目改为实测。
+继续核对套件实际交付、额外雇佣槽和合同报价、无人机各阶段的现版计时，以及各剧情路由的开放条件。

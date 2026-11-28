@@ -59,11 +59,20 @@ Unknown User 在首次对话提出交换条件。游戏内防火墙需要带至�
 
 已有 `RM7-E1SCP Transit` 时，也可按 [D4RK via RM7-E1SCP](#d4rk-via-rm7-e1scp) 复查连通性和目标访问权限。
 
+后续实测 `D4RK RM7EG` 维护期间，可以走东区支路：`RM7-E1L5 → RM7-E1L2CT → B43271N → B43274N → B43273N`。关键是先取得并**登录上游 SAI 的有效访问**。实测用升级后 15 点 Porter 在 `RM7-E1L2CT` 打开「简单解密」，点「解密」后获得工具访问，再选中该访问并登录。随后复用 `B43271N`、`B43274N` 已有的 By Hack 访问，分别登录，最终连通目标。不能只见父节点地图已连接就假定可继续向下游转接。
+
+在 `B43273N` 用实装强度 23 的 `D-Badger v2.2` 通过三组图案，选择新访问进入 `Files`。下载并在桌面打开 `chat_fragments.txt`，再到 Messenger 选择 `Unknown` 继续强力解密套件的对话。
+
 ## Ghost Protocol suite
 
 社区归档的 `chat_fragments.txt` 指向游戏节点 `Koute_Secure_Hub`。将节点名直接填入游戏 Browser，实测显示页面未找到。在 Network Map 搜索 `Koute Secure Hub` 时返回 `0/0`。[剧情材料存档](https://github.com/3ncy/cor3/blob/main/chat_fragments.txt)
 
 社区归档的 Personal Log 记录了下载并打开 `chat_fragments.txt` 后出现的线索，可据此检查 Codex 是否更新，以及 Palimpsest 是否提供后续对话。[个人日志存档](https://github.com/3ncy/cor3/blob/main/Codex/Entry%203%20The%20Way/Personal%20Log.md)
+
+1. 与 `Unknown` 确认需要 `5CRYPt0L 0J`。回 `B43274N` 复用有效访问，从 `Files` 下载 `blackbox.log`。
+2. 在桌面双击 `blackbox.log` 前做好图案准备。实测双击立即开始计时，成功时事件记录出现 `3/3`，可读日志在前台打开。用本轮倒计时判断剩余时间。
+3. 回 `Unknown` 完成交换对话。若已提前解密，谈妥交换后再次打开已解密的 `blackbox.log`。实测此时出现「我找到坐标了」的回复。
+4. 发送坐标回复后核对 `Unknown` 收件及 `Notifications > Hints`。实测提示帕林普塞斯特开始搜索碎片带。把这条提示的时间作为起点，约四小时来自社区，游戏提示只显示了正在搜索。[社区提示存档](https://github.com/3ncy/cor3/blob/main/hints.md#15th-july)
 
 社区软件目录将支持 `.JJQV` 的 `5CRYPt0L 0J` 列在 `BMI-ZEN`，记录报价 108,550 CR、市场等级 3。进入方式、任务获取选项和实时购买条件仍待验证。[社区软件目录](https://github.com/3ncy/cor3/blob/main/Market/README.md#decrypt)
 
@@ -213,6 +222,8 @@ D-Badger 的 GPU 算力最低值为 0.72 PFLOPS，显存最低值为 0.83 TB。`
 按最紧缺资源在最低值与最高值之间的比例估算，与这套配装上三款模块的实测值相符。D-Badger 的显存范围为 0.83 至 1.85 TB，现有 1 TB 估算约 11 点。`Loadout > GPU > Change` 可核对备件。本轮可用列表只有现装 GPU，D-Badger 的实际强度和操作许可仍待验证。
 
 一次实测 `Force Recon 13D`（1.5 TB 显存）报价 30,935 CR，`Quartz 28-BR`（2.8 kW）报价 19,895 CR，与 `D-Badger v2.2` 合计 79,120 CR。可在同一市场核对这三项的实时价格和库存。
+
+后续实测按同一报价购齐三项，商品提示可在配装找到。关机后先换 2.8 kW 电源，再换 GPU，卸下 Cypher、单装 D-Badger 并开机。`UNO 6.651`、`Force Recon 13D`、6 TB `Emerald H3S12`、`Quartz 28-BR` 的实际功耗为 2.4 / 2.8 kW，D-Badger 显示 23 点强度。买齐装机后可直接进入 `B43273N` 的正常工具挑战，实测通过并取得目标文件。同硬件单装 Porter-lite r4 的实测强度为 15。
 
 ## SOYUZ route
 
