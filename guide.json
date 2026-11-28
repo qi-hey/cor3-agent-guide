@@ -58,6 +58,7 @@
     {"id": "305", "status": "unverified", "path": "docs/story.md", "section": "305 Herald's Trail"},
     {"id": "market-jobs", "status": "verified", "path": "docs/market.md", "section": "Market Job"},
     {"id": "regional-markets", "status": "verified", "path": "docs/market.md", "section": "Regional markets"},
+    {"id": "hire-reliability", "status": "verified", "path": "docs/market.md", "section": "Hire reliability"},
     {"id": "decrypt-and-extract", "status": "verified", "path": "docs/market.md", "section": "Decrypt & Extract"},
     {"id": "loadout-power", "status": "verified", "path": "docs/market.md", "section": "Loadout and power"},
     {"id": "paid-ice-wall", "status": "verified", "path": "docs/market.md", "section": "Paid ICE WALL"},

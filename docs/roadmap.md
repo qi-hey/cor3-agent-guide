@@ -18,8 +18,8 @@
 | 303 Wings of Mars | 302 对话收尾，Chris 私聊 | 蓝图、工具、债务、15 阶段装配及试飞 | 无人机、304 |
 | 304 Line to the Ground | 303 完成后原页重连 | Aurana → Vladimir → Aurana，通信设备和剧情投送 | 305 |
 | 305 Herald's Trail | 304 完成后原页重连 | QR 线索、档案站、Mike Peters、Vladimir | 主线阶段结算 |
-| Black Ledger | Home 市场可靠度 5.0、专家与雇佣槽 | 普通 USOL 雇员首次远征、失败触发、精英第二次远征 | Torchbearer 条件之一 |
-| Expansion of the stash | Home 市场可靠度 5.0 | Veran、五份货物线索、Old Depot 17 | 仓库扩展 |
+| Black Ledger | 社区称需专家与额外雇佣槽，先核对独立的 Hire 可靠度 | 普通 USOL 雇员首次远征、失败触发、精英第二次远征 | Torchbearer 条件之一 |
+| Expansion of the stash | 专家入口要求 Hire 可靠度 5.0 | Veran、五份货物线索、Old Depot 17 | 仓库扩展 |
 | Fragile deal | Private Matters 完成 | Chuck 的新对话、两笔修复、交易和紧急协议 | Martian Silence 后续 |
 | 2251 Crisis / August～December | 按此前月度任务和新闻触发 | 见[活动路线](events.md) | 剧情碎片及活动完成条件 |
 
@@ -75,7 +75,7 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 
 来源：[社区 Black Ledger 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.gyzqjjair1gj)。已实测开场见[Black Ledger](story.md#black-ledger)。
 
-1. 在 Home 市场达到可靠度 5.0 后检查 `Hire > Specialists` 的实际解锁状态。社区明确提到要先购买**第一个额外雇佣槽**才可派遣；检查总槽位、占用和当前报价。
+1. 检查 Home `Hire > Specialists` 的实际解锁状态。实测专家要求的是雇佣页自己的 5.0 可靠度，市场页头 CRL 5.0 不足以解锁，见 [Hire reliability](market.md#hire-reliability)。社区称黑账需要专家及**第一个额外雇佣槽**，这项依赖仍待验证；同时检查普通 USOL 雇员是否已能执行剧情目标。
 2. 在 `RM7-S4L4` 打开 `cufgu ab ginhu Koute.png`，再读 Black Ledger 的 `Personal Log - PALIMPSEST cipher`，与 Unknown 接受取回容器的委托。
 3. 去 `URM7-M` 雇一名普通 **USOL** 雇员，派往 `Koute` 执行对应容器任务。不能用其他阵营的普通雇员替代；出发前核对目的地、目标和时长。
 4. 社区称首趟是剧情设定的失败，不要求持续干预。失败后主动打开新的 Black Ledger 法典、读完失败记录，再找 Unknown。
@@ -86,7 +86,7 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 
 ## Expansion of the stash plan
 
-社区路线要求 Home 可靠度 5.0：
+社区路线要求专家入口，实测该入口取决于 Home 雇佣页可靠度 5.0，与市场页头 CRL 分开：
 
 1. 从 Home `Hire > Specialists` 联系专家 Veran，走完开场。
 2. 在 `RM7-E1L3` 下载并打开 `container_transfer.log`、`incident_report_cargo_47.log`，阅读对应法典。
