@@ -19,7 +19,7 @@
 5. 去 `RM7-W3NCP` 下载并打开 `cedrt-ddab-bckp201751.cr3z`，检查解出的 `CEDRT Expedition Check` 文件夹。回到**仍连接 RM7-A2ES**的状态，向 Natalia 交付所需材料。
 6. 社区记录约 86% 后再等五小时，章节自动完成。触发后查看 Chris、Natalia、Quests 和碎片；50% 状态不能直接套用这个末段五小时。
 
-当前目标已在 [August tablet](story.md#august-tablet) 留有实测入口，继续前核对当轮任务状态。
+已实测取得 `RM7-W3NCP` 的访问、连接 `RM7-A2ES` 并与 Natalia 完成开场。任务面板显示 71%，下一步查她的回信和远征备份。[August tablet](story.md#august-tablet)
 
 ## September plan
 

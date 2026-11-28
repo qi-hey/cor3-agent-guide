@@ -175,6 +175,10 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 1. 在信使收到 Christopher Tong 确认平板已交给 Natalia Gromova 的消息后，询问下一步。实测他会发来推荐信、平板的游戏内地址和 Natalia 的联系人编号。完成该段对话后，任务面板显示 50%。
 2. 在 Network Map 搜索对话给出的 `855.529.8.2` 并按 Enter，实测定位到 `RM7-A2ES`，类型为 `CEDRT private`，显示 20 点防御。
 3. 回复 Christopher Tong 对话末尾的确认选项后，实测提示面板显示「下一步尚不可用」。当时已连通 `RM7-W3NCP`，连接 `RM7-A2ES` 仍提示「无可用路径」。后续按当前游戏提示核对路由和权限。
+4. 后续实测打开推荐信，August 到 57%。用强度 15 的 Porter-lite r4 通过 `RM7-W3NCP` 的图案挑战，选中新增访问并登录。再从地图连接 `RM7-A2ES` 成功。
+5. 保持 `RM7-A2ES` 连接，在 Messenger 逐字键入 Christopher Tong 给出的编号。确认终端显示输入且「添加」变为可用后提交。打开 Natalia Gromova 的对话，发完当前所有回复。实测 August 到 71%，她说会联系地面朋友并回复。
+
+`RM7-W3NCP > Files` 初次登录已加载文件列表，目标远征归档当时仍未出现。收到 Natalia 的下一步请求后再去复查。[后续准备](events.md#august-plan)
 
 ## Black Ledger
 
