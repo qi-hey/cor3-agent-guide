@@ -74,9 +74,15 @@ Unknown User 在首次对话提出交换条件。游戏内防火墙需要带至�
 3. 回 `Unknown` 完成交换对话。若已提前解密，谈妥交换后再次打开已解密的 `blackbox.log`。实测此时出现「我找到坐标了」的回复。
 4. 发送坐标回复后核对 `Unknown` 收件及 `Notifications > Hints`。实测提示帕林普塞斯特开始搜索碎片带。把这条提示的时间作为起点，约四小时来自社区，游戏提示只显示了正在搜索。[社区提示存档](https://github.com/3ncy/cor3/blob/main/hints.md#15th-july)
 
-社区软件目录将支持 `.JJQV` 的 `5CRYPt0L 0J` 列在 `BMI-ZEN`，记录报价 108,550 CR、市场等级 3。进入方式、任务获取选项和实时购买条件仍待验证。[社区软件目录](https://github.com/3ncy/cor3/blob/main/Market/README.md#decrypt)
+一次实测交坐标约四小时后，在原标签刷新并重开 Unknown 的 Messenger 对话，看到套件交付确认。`5CRYPt0L 0J` 已出现在 `Loadout` 软件列表，剧情交付这一件无需采购。社区目录另有 `BMI-ZEN` 的历史市场记录。[社区软件目录](https://github.com/3ncy/cor3/blob/main/Market/README.md#decrypt)
 
-后续的文件顺序、Unknown 约四小时等待、专用套件与 303 对话已整理到[302 准备路线](roadmap.md#302-ghost-protocol-plan)。旧资料对市场位置有不同记录，先核对任务获取和当轮商品。
+## Ghost Protocol attack logs
+
+实测关机卸下 Porter-lite，再装 `5CRYPt0L 0J`。以 `UNO 6.651`、`Force Recon 13D`、6 TB `Emerald H3S12` 与 `Quartz 28-BR` 启动，界面显示解密强度 `14/46`。这套装机可打开剧情文件的挑战。
+
+双击 `attack_logs.jjqv` **立即启动 120 秒、4 次提交的终端参数谜题**。开题前准备[候选清单和提交方法](puzzles.md#ghost-protocol-config)。一次超时后挑战窗自动关闭，再打开文件短暂显示 `ACCESS TEMPORARILY LOCKED` 和重试倒计时。按当轮倒计时重试。
+
+解密成功后核对生成文件并打开，再依次查 `CEDRT Work Chat`、Aurana 和 Chris 的私聊。[302 后续步骤](roadmap.md#302-ghost-protocol-plan)
 
 ## Private Matters
 

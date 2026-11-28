@@ -32,7 +32,7 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 1. 阅读新的 `attack_logs` 材料和 `3.3 Ghost Protocol` 法典。安装适配 `D4RK/B1N` 的 `D-Badger v2.2`。
 2. 先连接 `B43274N` 并取得该节点访问，再在地图搜索游戏地址 `854.266.7.3`，按 Enter 发现 `B43273N`。再取得后者访问，下载并打开 `chat_fragments.txt`。社区称此动作触发与 Unknown 的新对话。
 3. 回 `B43274N` 下载 `blackbox.log`。准备好图案后再双击桌面文件，双击即进入计时挑战。跟 Unknown 谈妥交换后打开可读日志，发送坐标回复。收到确认后，`Hints` 实测显示碎片带搜索已开始。社区记录等待约四小时。
-4. 核对 `5CRYPt0L 0J` 的实际获取途径与装机条件。装备后重新打开桌面的攻击日志，检查实际文件扩展名并完成解密。
+4. 实测约四小时后刷新原页，从 Unknown 的新回信确认 `5CRYPt0L 0J` 已交付，到 Loadout 核对并安装。双击 `attack_logs.jjqv` 会立即开始 120 秒的终端参数谜题，按[开题准备](puzzles.md#ghost-protocol-config)操作。
 5. 在 `CEDRT Work Chat` 向 Chris 汇报，再找 Aurana，最后进入 **Chris 的私聊**，直到 303 和个人无人机装配入口出现。
 
 已实测东区替代路线、两个剧情文件和坐标交付。官方 2026-07-15 公告确认有任务专用路线。[302 Ghost Protocol](story.md#302-ghost-protocol) · [Ghost Protocol suite](story.md#ghost-protocol-suite)
@@ -82,7 +82,9 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 5. 在 `URM7-S5L2` 下载并打开 `koute_message_fragment.txt` 和 `MARKET_DIGITAL_SIGNATURES.dat`，完成 Unknown 的后续请求，才解锁 USOL 精英雇员。
 6. 用符合新任务条件的精英雇员再次派遣，回程交付 `KTE-4417` 给 Unknown 并核对任务与奖励。
 
-`Terms sent` 是继续查前置和请求的提示，不能单凭这张卡假定远征已经开始。社区未给出可确认的槽位价格、合同时长或精英解锁全部 UI 条件，需在游戏核对并补记。该节点另有 `Hochmetall Security - Internal Inspection Order.png`，线索指向 `Kouteoutpostadministration.corie`，不等于输入站名就能领取黑账奖励。
+`Terms sent` 或 `TERMS ISSUED` 是继续查前置和请求的提示。尤索尔市场实测可只列出精英 Vector，第一档扩展报价为 25,000 CR。[尤索尔雇佣入口实测](market.md#usol-hire-availability)
+
+后续先复查普通承包人的游戏内解锁条件、库奥特目的地和派遣槽位。`RM7-S4L4` 另有 `Hochmetall Security - Internal Inspection Order.png`，线索指向 `Kouteoutpostadministration.corie`。
 
 ## Expansion of the stash plan
 
@@ -114,7 +116,7 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 | --- | --- | --- |
 | D-Badger v2.2 | Home CRL 4.0，实测曾报价 28,290 CR；用于 D4RK/B1N | GPU、显存、CPU、目标实际防御及安装后强度 |
 | Force Recon 13D + Quartz 28-BR | 实测曾报价 30,935 + 19,895 CR；与 D-Badger 合计 79,120 CR | 新 GPU 与 CPU 合计功耗、软件最紧缺资源、现金余量 |
-| 5CRYPt0L 0J | 实测 Unknown 收到交换所需坐标。社区目录列 BMI-ZEN、等级 3、108,550 CR | 先查回信和套件交付，购买时复核市场库存、等级、`.JJQV` 兼容与资源 |
+| 5CRYPt0L 0J | 实测 Unknown 在坐标交换后交付到 Loadout。社区另存 BMI-ZEN、等级 3、108,550 CR 的历史报价 | 先看回信与软件库存，用装机详情复核 `.JJQV` 兼容与资源 |
 | Porter-triX lr8 | 社区 USOL 等级 3、74,760 CR；303 许可证路线 | USOL 自身可靠度、RM7-A2ES 当前访问和兼容性，是否已有更省的有效入口 |
 | Screener Pro r10 | 社区 USOL 等级 1、41,160 CR，支持 D4RK/B1N 搜索 | 确实需要隐藏材料，且物品路线总成本优于现金替代 |
 | 专家、雇佣槽、合同 | 黑账与扩仓涉及不同入口 | 各自真实解锁条件、一次性与重复费用、剩余槽位及目的地 |
