@@ -1,0 +1,88 @@
+# 无人机装配准备
+
+检索日期：2026-11-28。下面来自[社区装配攻略](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.aqzh3cai0sz0)和[阶段归档](https://github.com/3ncy/cor3/blob/main/Expeditions/Personal%20drone%20assembling.md)，**本仓库尚未实测 303 装配**。价格和时间是准备预算用的历史记录，逐阶段以 UI 复核。
+
+## 303 Wings of Mars
+
+302 收尾后，与 Aurana、Chris 的私聊推进。社区路线在 `RM7-W3L4` 下载并打开 `Mantis_Blueprints.vbt`，然后到 `Expeditions > Personal drone assembling` 交付。同名蓝图在 `RM7-W3L3` 也有归档记录。
+
+先在装配窗口查看当前与后续阶段，区分物品替代、必须付款、小游戏、计时和需要再次对话的任务。下表同一行的分项均需完成，“或”只表示该项的替代选择。
+
+## Assembly stages
+
+| 阶段 | 物品、动作及现金替代 | 提前准备与等待 |
+| --- | --- | --- |
+| 01 FARLINE Universal Crimper | 工具一把或 27,000 CR；另付 Chris 债务 30,000 CR，交剧情文档 | 蓝图/Viibot 文档要先打开，完毕回 Chris |
+| 02 Workshop Selection | CUU 40,000 CR，或 Hangar 15,000 CR | 社区记录 CUU 约 4 小时，Hangar 约 20 小时；后续差异未确认 |
+| 03 Seed Funding | 10,000 CR | 付款后核对新对话和第四阶段 |
+| 04 Forged Drone License | `RM7-A2ES` 下载 `TRN_OPERATOR_L3.JJQV`，解密后回传处理结果 | `.JJQV` 套件、目标访问、矩形分区小游戏和审批等待 |
+| 05 Worker Clothing | 帽子 3 + 靴子 3 或 23,000 CR；两种能量棒各 3 或 47,000 CR；High-load auxiliary cable 2 或 82,000 CR | 小件别提前卖掉，分别核对三项交付 |
+| 06 Superconductor | Nergalium-79-B slab 1 或 63,000 CR；Core tech NIC "Nano" package 1 + Water vial 3 + Artificial milk 3 或 72,000 CR | 纳米组件、水和奶属于一组替代条件 |
+| 07 Shielding Element | Californium-252 slab 1 或 45,000 CR；Holocene Holographic cable 1 或 17,000 CR；Scissors 3 + Scalpel 3 + NPO "Platforma" straps 2 或 94,000 CR | 医疗工具和背包连接带要单独保留 |
+| 08 Electronics | Circuit components 2 或 26,000 CR；Painkiller inhaler 3 + small oxygen inhaler tank 3 或 95,000 CR；METALIFE medical components 2 或 61,000 CR | Circuit components 后面还要两件 |
+| 09 Optical Sensors | Holographic processor 1 + Hydrogel Burn kit 3 或 51,000 CR；Circuit components 2 + Holographic processor 1 或 47,000 CR | 本阶段共需两个处理器，304 另可能用一个 |
+| 10 Hostile Infringement Protection Firmware | 一项小游戏或 16,300 CR；IFF codes 11,800 CR；另一项小游戏并付 7,450 CR | 不是所有小游戏都能用现金跳过，先看当前任务卡 |
+| 11 Assembly and Calibration | SPI "Smartwrench" 1 + High-load auxiliary cable 1 或 44,000 CR | 留第三条辅助电缆；校准时间以 UI 为准 |
+| 12 Assembly Slot | 2,860 CR | Chris 归档对话称随后总装约 8 小时 |
+| 13 Cargo Test | 1,500 CR，完成 Cargo、Comms、Stealth 等试验 | 后续归档对话称实飞测试约 20 小时，记录实际开始/结束 |
+| 14 System Integration | 5,000 CR，处理适配器和固件 | 对话与任务卡都确认完成后再进登记 |
+| 15 Transfer / Official Recognition | 4,325 CR，设置无人机名称并等待审核 | 两份资料名称不同；社区称名称 15 字符，实际限制以输入框为准 |
+
+现金值只对应表列替代或阶段费用，未含软件、装备、雇佣、补充物资、重试和其他剧情。
+
+第四阶段社区列 `Porter-triX lr8`（USOL 可靠度 3.0，旧价 74,760 CR）作为目标访问工具。先确认节点真实类型、现有任务访问及挑战入口，满足时可省这笔购置。不要因为 Home 已达 5.0 就认为 USOL 的等级也够。
+
+## Materials to reserve
+
+以下是按物品路线把社区清单汇总的**规划数量**，不是当前账号库存。已在某阶段交付过的物品从剩余需求扣除；占用过多时比较未来替代费和保留成本，再决定出售。
+
+| 物品 | 303 总量 | 304 额外预留 | 用途 |
+| --- | --- | --- | --- |
+| FARLINE Universal Crimper | 1 | 1，或走现版现金替代 | 阶段 01；通信设备 |
+| Old Abibas beanie | 3 | 0 | 阶段 05 |
+| CCS "Kaloshi" Utility boots | 3 | 0 | 阶段 05 |
+| Soylent green bar / Kosmonavt Energy Bar | 各 3 | 0 | 阶段 05 |
+| High-load auxiliary cable | 3 | 0 | 阶段 05 两件、阶段 11 一件 |
+| Nergalium-79-B slab | 1 | 0 | 阶段 06 |
+| Core tech NIC "Nano" package | 1 | 0 | 阶段 06 |
+| Water vial / Artificial milk | 各 3 | 0 | 阶段 06 |
+| Californium-252 slab | 1 | 0 | 阶段 07 |
+| Holocene Holographic cable | 1 | 0 | 阶段 07，与辅助电缆不同 |
+| Scissors / Scalpel，CCS Field Surgeon Kit Mk2 | 各 3 | 0 | 阶段 07 |
+| NPO "Platforma" straps with backpack connector slot | 2 | 0 | 阶段 07 |
+| Circuit components | 4 | 0 | 阶段 08、09 各两件 |
+| CCS Painkiller inhaler / small oxygen inhaler tank | 各 3 | 0 | 阶段 08 |
+| METALIFE medical components | 2 | 0 | 阶段 08 |
+| Holocene / Holoscene Holographic processor | 2 | 1，或走现版现金替代 | 阶段 09 两件；资料拼写不统一，以物品详情核对 |
+| CCS Hydrogel Burn kit | 3 | 0 | 阶段 09 |
+| SPI "Smartwrench" Powered adjustable wrench | 1 | 0 | 阶段 11 |
+
+收藏任务物品时可先整理仓库和邮件；不能为了腾一点空间卖掉后面可替代数万 CR 的必需物品。反过来也无需无限囤积超出剩余需求的重复件。
+
+## Budget and choices
+
+按上表做出的预算计算：
+
+| 方案 | 表列费用合计 | 计算边界 |
+| --- | --- | --- |
+| 全部可替代项选 CR，Hangar | 898,235 CR | 含跳过第一项固件小游戏的 16,300 CR；仍有必须玩的小游戏 |
+| 全部可替代项选 CR，CUU | 923,235 CR | 比 Hangar 多 25,000 CR |
+| 所有可交物品均已有、做可替代小游戏、Hangar | 87,935 CR | 只是表列不可替代现金项的理论小计，获取材料本身不免费 |
+
+这不是打到 305 的总成本，也不是当前应一次性攒够的金额。实际可混合交物品与付款，边推进边做其他内容。工具、通行、区域可靠度和后续 304 的开销另算。
+
+比较每项物品路线的获取成本与替代费用。钱够且目标是尽快推进时，可按已获游戏内 CR 授权付款；等待掉落会更省时，优先与已有计时并行。社区的 `Money Talks` 成就要求全额付款，不能为追这个成就默认把所有物品选项都跳过。
+
+## Timers and flight
+
+1. 归档里的 CUU 4 小时、Hangar 20 小时、总装 8 小时、实飞测试 20 小时只表示各自的近似等待。资料混合旧版本，不据此给玩家承诺整体工期，也不把可能重叠的计时重复相加。
+2. 每次提交后确认下一阶段状态、Chris 对话与具体倒计时。官方 2026-07-23 说明阶段会等待真实的计时、小游戏或后续动作；只点按钮不代表已经完成。
+3. 登记后检查是否真正开放普通无人机远征。按剧情选一次安全任务，回程完成 Chris 的维修和充电教学，再核对 `Wings of Mars` 和成就。
+4. 给 304 保留足够耐久和至少 30 电池的准备预算，避免主线设备准备好却因无人机仍在普通出勤而耽误投送。无任务价值的远征不要盖过即将可做的主线。
+5. 每个真实等待窗口按[并行清单](roadmap.md#parallel-work)处理其他开放任务。普通掉落、奖励和采购先检查邮件；官方 2026-10-21 已调整满仓投递机制。
+
+## License puzzle preparation
+
+社区称第四阶段的 `Disk partition` 是 Shikaku 变体：用不重叠矩形覆盖棋盘，每块包含恰好一个数字且面积等于该数字。开题前先读当前格数、规则、计时和提交方式。
+
+可先根据数值列出矩形候选，利用边界、唯一覆盖和互斥关系逐步排除，求得完整分区后再在界面提交。轮换棋盘要按当轮可见数据求解，不能用他人截图当固定答案；解密后的文件还要回传目标节点并确认任务收件。

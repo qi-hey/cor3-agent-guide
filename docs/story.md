@@ -67,6 +67,8 @@ Unknown User 在首次对话提出交换条件。游戏内防火墙需要带至�
 
 社区软件目录将支持 `.JJQV` 的 `5CRYPt0L 0J` 列在 `BMI-ZEN`，记录报价 108,550 CR、市场等级 3。进入方式、任务获取选项和实时购买条件仍待验证。[社区软件目录](https://github.com/3ncy/cor3/blob/main/Market/README.md#decrypt)
 
+后续的文件顺序、Unknown 约四小时等待、专用套件与 303 对话已整理到[302 准备路线](roadmap.md#302-ghost-protocol-plan)。旧资料对市场位置有不同记录，先核对任务获取和当轮商品。
+
 ## Private Matters
 
 1. 在 `RM7-N2ECP` 的游戏内 ICE WALL 完成图案挑战后，打开 SAI，阅读与 Ozren Navratil 有关的 Valeriani 文件。按文件里的游戏内联系人加入 Messenger，完成开场对话会推进到 20%。
@@ -110,6 +112,8 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 ## Fragile deal
 
 完成《私事》后的首次检查显示 21%。已确认 Ozren 同意准备情报，并要求玩家与 ChuckTheFerry 敲定交易。法典里的「2：脆弱交易」个人日志会确认交易已获批准。再次打开 Chuck 的对话时，本次尚无新的回复选项。
+
+社区后续的两笔修复、六小时等待、30,000 CR 或文件分支、紧急协议交付与末段等待见[Fragile deal plan](roadmap.md#fragile-deal-plan)。这些步骤仍待实测，不把末段等待套在当前早期进度上。
 
 ## RM7-ST/A-S4 route
 
@@ -165,6 +169,8 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 
 ## Black Ledger
 
+专家、额外雇佣槽、首趟失败后的法典触发与精英远征完整准备见[Black Ledger plan](roadmap.md#black-ledger-plan)。下文保留已实测结果。
+
 1. 连上 `RM7-S4L4`，用有效的游戏内 SAI 访问打开 Files。下载并打开 `cufgu ab ginhu Koute.png`。
 2. 到 `法典 > 第3条：路 > 黑账` 展开文件夹，打开「个人日志——帕林普塞斯特密码」。回 Messenger 选择新出现的 `Unknown`，走完对话。实测这一段将黑账从 10% 推进到 40%。
 3. 对话要求从尤索尔市场雇用符合条件的承包人，前往库奥特站取回装有记录仪的货箱。
@@ -217,3 +223,5 @@ D-Badger 的 GPU 算力最低值为 0.72 PFLOPS，显存最低值为 0.83 TB。`
 CORIE 3.104.9 更新公告将完成 `304 Line to the Ground` 列为解锁条件。完成 304 后重连 COR3，在 Quests 找 `305 Herald's Trail`。公告列出 304 和 305 的 CR 和名望奖励。[CORE Corp. 更新公告](https://x.com/cor3corp/status/2117553114806931812)
 
 本攻略尚未实测 305 解锁和完成。推进后核对 Quests 和实际到账。Fragmentary Order 的账号折扣在官网结算页核对。
+
+提前准备的 [303 无人机](drone.md)、[304 通信设备与投送](roadmap.md#304-line-to-the-ground-plan)、[305 QR 与档案站](roadmap.md#305-heralds-trail-plan)均已整理，社区路线仍待逐项在游戏验证。

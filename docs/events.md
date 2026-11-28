@@ -1,0 +1,123 @@
+# 月度调查和新闻后续
+
+检索日期：2026-11-28。以下为[社区长攻略](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit)的原创概括，结合版本公告校正；**未实测的后续仍是待验证路线**。June、July 的已走通动作留在 [story.md](story.md#june)。个人联系人标识、控制台返回值和优惠码只保存到玩家自己的进度。
+
+## Event availability
+
+`June`～`December` 是 2251 Crisis 的章节名称，不是要求玩家等到现实同名月份。社区文档中的 8～9 月日期是 2026 年历史放出时间。官方 2026-10-13 已取消旧日期对等级的阻挡，2026-11-03 又说明 C 系列碎片随任务出现，无需等日历。
+
+能否补完具体旧活动、获得当时限定成就或个人优惠，要在当前游戏 UI 核对，不能从“等级取消期限”推断全部奖励可追溯。官方 2026-08-25 对个人活动码的说明限定为活动期间赚取，不承诺现在补做就能取得。完整无人机不是社区所列新闻线的必需前置，但各章节自身条件和先前任务仍需满足。
+
+月度近似等待属于社区历史记录，只有发送了实际触发回复才开始算；找不到新选项时先检查对应文件是否打开、法典是否读过、目标节点是否仍连通。
+
+## August plan
+
+1. July 后社区记录约 24 小时再接 Chris 的卫星侦察。若该步骤已做，直接从当前对话继续，别重新等 24 小时。
+2. 地图搜索游戏地址 `855.529.2.04` 找 `RM7-ST/A-S4`，取得有效访问，下载 `e4-08-92251_auto_control_11-ST59.raw`、`e4-08-92251_auto_control_14-ST59.raw`，按 11、14 顺序打开并向 Chris 汇报。
+3. 旧攻略曾记录 USOL 雇员代取路线会卡住派遣队列，未找到可靠的现版修复依据。准备时优先正常节点取文件路线，不把旧 bug 当成现版必现。
+4. 社区记录随后约三小时，Chris 给 `Staff_agent627_recommendation_letter.txt` 和 Natalia 的联系信息。先连 `RM7-A2ES`（游戏地址 `855.529.8.2`）再按自己的联系人信息加 Natalia。
+5. 去 `RM7-W3NCP` 下载并打开 `cedrt-ddab-bckp201751.cr3z`，检查解出的 `CEDRT Expedition Check` 文件夹。回到**仍连接 RM7-A2ES**的状态，向 Natalia 交付所需材料。
+6. 社区记录约 86% 后再等五小时，章节自动完成。触发后查看 Chris、Natalia、Quests 和碎片；50% 状态不能直接套用这个末段五小时。
+
+当前目标已在 [August tablet](story.md#august-tablet) 留有实测入口，继续前核对当轮任务状态。
+
+## September plan
+
+1. August 完成后连 `RM7-A2ES`，与 Natalia 对话，打开她发来的照片，再向 Chris 汇报。
+2. 获取武器包有两条社区路线：`D4RK RM7MI > Market > Gear` 购买 `Weapon Drop`，或在连接 `D4RK RM7EG` 后找站内 Chuck，帮他把 `data_recover_54124.dat` 上传到 `URM7-S5L2`。先核对购买价格和已有上传访问再选。
+3. 回 Chris 确认收件，社区记录两小时后再连 `RM7-A2ES` 找 Natalia，取得卫星访问码。**以自己当前对话或法典里的码为准。**
+4. 连 `RM7-ST/A-S4` 下载并运行 `LOOMING_Sat_control_v2_43_portable.exe`，运行时保持节点连接，输入当轮码后标记人物和建筑，下载结果。
+5. 连回 `RM7-A2ES` 向 Natalia 交付。社区记录约 1～1.5 小时后收到行动结果，再完成她和 Chris 的对话。
+6. 社区记录约 89% 后再五小时完成。逐段记时，不从第一次对话就把所有等待相加。
+
+## October plan
+
+1. September 完成后连 `RM7-A2ES`，读完 Natalia 的新对话及末尾确认，取得新卫星码。
+2. 连 `RM7-ST/A-S4` 运行卫星工具。天气会影响观察，先看 Weather 与可见提示。社区称需要标四个区域；下载结果、打开，再连回 `RM7-A2ES`。
+3. 打开 Natalia 的录音与三张现场图片，再找 Aurana 和 Chris。材料都要打开，否则后续对话可能不出现。
+4. 接到 Cody Rennick 的要求后完成三笔市场委托并核对结算，回他的对话。
+5. 连接 `RM7-E1SCP`，下载并打开 `TRANSIT_BATCH_LOG_TRB-2231-0447`。保持连接，在游戏 Browser 的 `Trade & Shipment Database > Table View` 输入 `TRB-2231-0447` 并点 Load。
+6. 选中表内所有 `[REDACTED]` 行再导出，社区当时为六项；以本轮表格为准。打开得到的 `vessel_export.dat`，联系 James Curtis Fung。
+7. 社区记录约 88% 后五小时左右完成。未出现委托或数据库页时，检查前一个对话和三笔结算，不以重买中转替代剧情触发。
+
+## November plan
+
+1. 到 `B43271N` 下载并打开 `p_contractors_f_8V_2.doc`。保持 `D4RK RM7EG` 连通，在 4D4RK 站内搜索文档里的昵称，核对 `NineM1l`。
+2. 社区说明可不付他索要的 100,000 CR：约一小时后 James 仍会回复。默认先核对现版的免费等待分支，避免为同一步重复付费。
+3. 按 James 提示去 `D4RK T43274` 取 `r00ky_u6-2rms.txt`。这个名称与其他章节的 `B43274N` 不同，按当前地图搜索结果核对，不擅自当成同一节点。
+4. 在游戏地图分别搜索 `855.529.0.31`、`855.529.0.41` 并按 Enter，发现 `RM7-PCC1` 和 `RM7-PCL1`，再继续 James 对话。
+5. 等游戏的红色安全对话层出现，按剧情回复完成，再回 James。社区此时约 68%。
+6. 社区记录约七小时后出现 Deimos 事故新闻，**打开新闻**后约 30 分钟 James 才回复。完成回复后约六小时再获碎片。把新闻阅读作为独立触发点保存，避免只被动等待总时间。
+
+## December plan
+
+社区要求先完成此前活动章节及微支线；这不是要求先完成无人机或现实等待到十二月。
+
+1. 在仓库和邮件找 `Sealed package`，用菜单 `Use`。首次报错后读 `2251 Crisis / December` 的 Personal log。
+2. 连 `D4RK RM7MI`，在 `Market > Gear` 核对 `Airgap Unit`，社区旧价 20,000 CR。先确认本步已触发，再购买和使用。
+3. 游戏刷新后打开桌面的 `manual.txt`，再用 `Sealed package`，MR-7 读盘器会出现三张 `DOUBLE-R` 盘。
+4. 社区称修好其中一张即可解锁三张。**先读完整修复流程再按 Insert**，见下节。每轮只有有限尝试，失败后先核对当前状态和正常重试入口。
+5. 解锁后打开三张盘中的**每一个文件**，再找 Aurana。对话后还要打开她给的最后文件，核对 December、最后碎片和活动结算。
+
+## Reader repair preparation
+
+以下为社区记录的固定维修操作，均未实测；数字是设备谜题参数，不是个人优惠码。只有屏幕错误码和状态相符时才继续，偏离时回查手册。
+
+| 当前状态 | 操作 | 应出现的下一状态 |
+| --- | --- | --- |
+| E-14，待机 | Shield/Freq/Filter 为 ON/B/OFF，按 Service，输入 47，再按住 Service 约五秒 | E-33 |
+| E-33 | 保持 ON/B/OFF，关 Power，在关机时输入 6614，再开 Power | 无错误、同步约 10% |
+| 首次校准 | OFF/A/ON，关 Power，按住 Service 约 6～8 秒并开 Power，显示 CALIBRATION 后释放 | 按提示依次 DRIFT 53、CLONE 37、BURN 18、WAVE 44 |
+| E-71，同步约 50% | ON/B/OFF，短按 3 启动灯序列，按观察响应：LOCK 一次→8，POWER 一次→2，LOCK 三次→1，无闪→9 | 可进行下一次校准 |
+| 第二次校准 | ON/A/OFF，按上述关机、持 Service、开机方法 | PULL 29、VOID 62 |
+| E-88 | ON/B/OFF，输入 391 | 无错误，同步可能回到约 70% |
+| 第三次校准 | ON/A/OFF，再进校准 | DRIFT 53、VOID 62、BURN 18，达到 100% |
+| 100%，无错误且 Lock 关闭 | 按 READ；仍灰显时正常关开 Power，不按住 Service | 三盘文件可读 |
+
+读取当前灯号，不要盲目一次键入整串答案；持按时间以游戏是否进入目标状态为准。社区记录用尽三次需原标签正常刷新重试，不是打开第二个游戏页。
+
+## News and micro quests
+
+下面是历史事件的查漏清单，全部需对照当前 News、Forum、Hints 和完成状态。名称、下载按钮或任务阶段不符时记录实际差异；完成后只把真正领取的碎片记为已得。
+
+| 任务 | 社区所列主要触发 |
+| --- | --- |
+| Modest Price Uptick | 打开新闻；`RM7-E1L5` 的供应指令、`RM7-S4L4` 的广播、`RM7-S4L2` 的媒体盘；对应 June，媒体盘后社区约五小时 |
+| Lunar Arcade | 打开相应新闻 |
+| Living Terraformer | 阅读对应 Forum 主题；导出含大段剧情，最终触发需按当前 Hints 核对 |
+| Terra Matter's Broken Promise | `RM7-N2ECP` 的 Ozren 请求文件、Ozren 对话；卡住时补读 Peak of Demand、Orbit-12 和本新闻 |
+| The Pit | 打开相应 Forum 主题 |
+| USOL Housing Scandal | 新闻、Forum 图片 `breakdown_log_arcpoint.jpg`；`URM7-S5L2` 三份住宅转换、外派、库存报告，全部打开 |
+| Terra Mater | Forum 的 VELA-7 合成牛排主题 |
+| Astrocrop Grows People | Forum 的培育人员主题；旧记录称附件不是完成硬前置 |
+| Neuroscreen Leak | Forum 两张脑图/Neuroscreen 图片，下载并打开 |
+| The Peak of Demand | 先推进 Private Matters 的 Chuck 会话；连 D4RK 后在剧情站完成对应对话 |
+| Orbit-12 | 新闻；`RM7-E1L3` 的 Arkwright/Ward 日志和 `RM7-N2ECP` 的 Ward/Holoscene 日志，全部打开 |
+| Naked Party | 新闻；`RM7-W3NCP` 的 `LINDSTROM_KELLER_SOFT_ECLIPSE_CHAT.log` |
+| 4_PMC | Forum 主题内打开 PMC 站点链接 |
+| 72 Hours | 打开相应新闻 |
+| Sector Kids | 打开相应 Forum 主题 |
+| Halcyon-42 | 打开 `Dockside Signal` 新闻 |
+| Our Star Is Dying | 打开相应 Forum 主题 |
+| New Lent | 打开相应新闻 |
+| Strange Order | CORIE 查 Yael Dross，加自己查到的联系人，读表单来源；`RM7-S4L4` 的 `client_list.txt` 和订单清单解密；必要时同页刷新后重开原 Forum |
+| They Are Not There | 打开相应 Forum 主题 |
+| Burnssy Rain | 打开相应新闻 |
+| Mule-9 Confirmed Captured | 打开新闻，再完成 Chris 的新对话 |
+| Found in Acid | 新闻和 Forum 都打开 |
+| Rebel movements | 打开相应新闻 |
+| 7_VR | Forum 主题内打开 COGN 站点链接 |
+| SkyLift | 打开相应新闻 |
+| Fragments of Earth | 新闻、Forum 的两张图片；CORIE 查 Theo Marn，完成对话，卡在 80% 时同页复查同步 |
+| RepEnt Do Not Sleep | 打开相应新闻 |
+| 10 Sect of the Sun | 新闻→`coul.light.corie` 的 Begin Reading；`RM7-S4L1` 三份调查、资金、行动文件；`solward-foundation.corie` 的限制拨款登记图，全部打开 |
+| Where Does the Self End? | 打开相应新闻 |
+| Aliens on Mars | 打开相应 Forum 主题 |
+
+社区对 July 归档有“解五份有效文件”和“全解二十份”两种历史表述。本仓库实测可看 `QUEST_RELATED`/`CORRUPTED` 标签并取得 Natalia 档案，优先按[已验证步骤](story.md#july-personnel-backup)和自己的 Hints 操作，避免重复解损坏文件。
+
+## Codes and rank checks
+
+读盘器 Codes 中的个人折扣码、可见性按钮和生成的联系人信息不写入公开攻略。保存在玩家私有环境，核对是否完整、是否领取及官网实际可用状态。
+
+活动完成、限时成就、等级和折扣分别确认。官方 2026-11-17 的等级自动折扣不等于仍能领到每一条旧活动优惠，见[结算核对](roadmap.md#completion-and-benefits)。资料和版本出处集中在[Sources](roadmap.md#sources)。
