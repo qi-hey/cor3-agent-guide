@@ -184,7 +184,8 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 4. 后续实测打开推荐信，August 到 57%。用强度 15 的 Porter-lite r4 通过 `RM7-W3NCP` 的图案挑战，选中新增访问并登录。再从地图连接 `RM7-A2ES` 成功。
 5. 保持 `RM7-A2ES` 连接，在 Messenger 逐字键入 Christopher Tong 给出的编号。确认终端显示输入且「添加」变为可用后提交。打开 Natalia Gromova 的对话，发完当前所有回复。实测 August 到 71%，她说会联系地面朋友并回复。
 
-`RM7-W3NCP > Files` 初次登录已加载文件列表，目标远征归档当时仍未出现。收到 Natalia 的下一步请求后再去复查。[后续准备](events.md#august-plan)
+6. 走完开场后复查 `RM7-W3NCP > Files`。实测可复用已有访问并下载 `cedrt-ddab-bckp201751.cr3z`。双击游戏桌面的归档解包，核对生成的 `CEDRT Expedition Check` 文件夹。
+7. 连回 `RM7-A2ES` 并打开 Natalia 对话。实测归档打开后对话自动显示随附 20 个文件的交付记录，任务推进到 79%。继续按信使回信推进。[后续准备](events.md#august-plan)
 
 ## Black Ledger
 

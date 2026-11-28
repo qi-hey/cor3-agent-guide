@@ -16,10 +16,10 @@
 2. 地图搜索游戏地址 `855.529.2.04` 找 `RM7-ST/A-S4`，取得有效访问，下载 `e4-08-92251_auto_control_11-ST59.raw`、`e4-08-92251_auto_control_14-ST59.raw`，按 11、14 顺序打开并向 Chris 汇报。
 3. 旧攻略曾记录 USOL 雇员代取路线会卡住派遣队列，未找到可靠的现版修复依据。准备时优先正常节点取文件路线，不把旧 bug 当成现版必现。
 4. 社区记录随后约三小时，Chris 给 `Staff_agent627_recommendation_letter.txt` 和 Natalia 的联系信息。先连 `RM7-A2ES`（游戏地址 `855.529.8.2`）再按自己的联系人信息加 Natalia。
-5. 去 `RM7-W3NCP` 下载并打开 `cedrt-ddab-bckp201751.cr3z`，检查解出的 `CEDRT Expedition Check` 文件夹。回到**仍连接 RM7-A2ES**的状态，向 Natalia 交付所需材料。
+5. 去 `RM7-W3NCP` 下载并打开 `cedrt-ddab-bckp201751.cr3z`，检查解出的 `CEDRT Expedition Check` 文件夹。回到**仍连接 RM7-A2ES**的状态后查看 Natalia 对话。实测可自动出现附有 20 个文件的交付记录，进度到 79%。
 6. 社区记录约 86% 后再等五小时，章节自动完成。触发后查看 Chris、Natalia、Quests 和碎片；50% 状态不能直接套用这个末段五小时。
 
-已实测取得 `RM7-W3NCP` 的访问、连接 `RM7-A2ES` 并与 Natalia 完成开场。任务面板显示 71%，下一步查她的回信和远征备份。[August tablet](story.md#august-tablet)
+已实测开场、远征备份解包和 79% 的交付记录。下一步检查 Natalia 的实际回复和任务面板。[August tablet](story.md#august-tablet)
 
 ## September plan
 

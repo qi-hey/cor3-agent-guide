@@ -36,7 +36,7 @@
     {"id": "july", "status": "verified", "path": "docs/story.md", "section": "July"},
     {"id": "july-personnel-backup", "status": "verified", "path": "docs/story.md", "section": "July personnel backup"},
     {"id": "august", "status": "partial", "path": "docs/story.md", "section": "August"},
-    {"id": "august-plan", "status": "unverified", "path": "docs/events.md", "section": "August plan"},
+    {"id": "august-plan", "status": "partial", "path": "docs/events.md", "section": "August plan"},
     {"id": "september-plan", "status": "unverified", "path": "docs/events.md", "section": "September plan"},
     {"id": "october-plan", "status": "unverified", "path": "docs/events.md", "section": "October plan"},
     {"id": "november-plan", "status": "unverified", "path": "docs/events.md", "section": "November plan"},
