@@ -82,7 +82,9 @@ Unknown User 在首次对话提出交换条件。游戏内防火墙需要带至�
 
 双击 `attack_logs.jjqv` **立即启动 120 秒、4 次提交的终端参数谜题**。开题前准备[候选清单和提交方法](puzzles.md#ghost-protocol-config)。一次超时后挑战窗自动关闭，再打开文件短暂显示 `ACCESS TEMPORARILY LOCKED` 和重试倒计时。按当轮倒计时重试。
 
-解密成功后核对生成文件并打开，再依次查 `CEDRT Work Chat`、Aurana 和 Chris 的私聊。[302 后续步骤](roadmap.md#302-ghost-protocol-plan)
+实测通过后，桌面的 `attack_logs.jjqv` 转为 `attack_logs.txt`。打开它，再到 `CEDRT Work Chat` 完成报告和后续回复。等群聊回复走完，转到 Aurana 私聊讨论无人机，然后在 Chris 私聊完成对话并选择 `Deal`。有些回复延迟出现，可以等消息更新再切换对话。
+
+本次主线对话期间到账 35,000 CR。收尾后 `Expeditions` 出现 `Personal drone assembling`，选择 `Start assembling` 进入 303 的第一阶段。[303 装配](drone.md#303-wings-of-mars)
 
 ## Private Matters
 

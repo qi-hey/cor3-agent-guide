@@ -33,7 +33,7 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 2. 先连接 `B43274N` 并取得该节点访问，再在地图搜索游戏地址 `854.266.7.3`，按 Enter 发现 `B43273N`。再取得后者访问，下载并打开 `chat_fragments.txt`。社区称此动作触发与 Unknown 的新对话。
 3. 回 `B43274N` 下载 `blackbox.log`。准备好图案后再双击桌面文件，双击即进入计时挑战。跟 Unknown 谈妥交换后打开可读日志，发送坐标回复。收到确认后，`Hints` 实测显示碎片带搜索已开始。社区记录等待约四小时。
 4. 实测约四小时后刷新原页，从 Unknown 的新回信确认 `5CRYPt0L 0J` 已交付，到 Loadout 核对并安装。双击 `attack_logs.jjqv` 会立即开始 120 秒的终端参数谜题，按[开题准备](puzzles.md#ghost-protocol-config)操作。
-5. 在 `CEDRT Work Chat` 向 Chris 汇报，再找 Aurana，最后进入 **Chris 的私聊**，直到 303 和个人无人机装配入口出现。
+5. 实测解密后打开 `attack_logs.txt`，在 `CEDRT Work Chat` 向 Chris 汇报并完成后续回复，接着走完 Aurana 和 Chris 的私聊。Chris 的 `Deal` 回复之后，打开 `Expeditions > Personal drone assembling`。
 
 已实测东区替代路线、两个剧情文件和坐标交付。官方 2026-07-15 公告确认有任务专用路线。[302 Ghost Protocol](story.md#302-ghost-protocol) · [Ghost Protocol suite](story.md#ghost-protocol-suite)
 
@@ -43,8 +43,8 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 
 完整的[15 阶段、材料数量、现金替代和预算](drone.md)已经单列。优先提前检查：
 
-1. `RM7-W3L4` 的 `Mantis_Blueprints.vbt`；社区也记载 `RM7-W3L3` 有副本。
-2. 工具、Chris 的债务，以及工作间快慢两条路线。
+1. 实测从 `RM7-W3L4` 取得 `Mantis_Blueprints.vbt`。打开蓝图后交付 ViBOT Documentation。社区也记载 `RM7-W3L3` 有副本。
+2. 第一阶段交工具或付 27,000 CR，再单独付 Chris 的 30,000 CR 债务。走完 Chris 的车间对话后可选 15,000 CR 的 HANGAR 或 40,000 CR 的 CUU。
 3. 第四阶段的 `RM7-A2ES` 访问、`.JJQV` 解密和回传。社区列出的 Porter-triX 需要 **USOL 市场可靠度 3.0**，不能只看 Home 等级。
 4. 装配期间保留所需日用品和组件，用等待窗口补材料、做市场委托、提高区域可靠度。
 5. 末段还有总装、测试、登记和首次出勤。付完最后一笔钱不等于 303 已完成，必须核对试飞、维护教学、Quests 和奖励。

@@ -1,10 +1,14 @@
 # 无人机装配准备
 
-检索日期：2026-11-28。下面来自[社区装配攻略](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.aqzh3cai0sz0)和[阶段归档](https://github.com/3ncy/cor3/blob/main/Expeditions/Personal%20drone%20assembling.md)，**本仓库尚未实测 303 装配**。价格和时间是准备预算用的历史记录，逐阶段以 UI 复核。
+检索日期：2026-11-28。阶段资料来自[社区装配攻略](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.aqzh3cai0sz0)和[阶段归档](https://github.com/3ncy/cor3/blob/main/Expeditions/Personal%20drone%20assembling.md)。本仓库实测 15 阶段列表、第一阶段交付和第二阶段解锁。后续工期和预算按各阶段界面复核。
 
 ## 303 Wings of Mars
 
-302 收尾后，与 Aurana、Chris 的私聊推进。社区路线在 `RM7-W3L4` 下载并打开 `Mantis_Blueprints.vbt`，然后到 `Expeditions > Personal drone assembling` 交付。同名蓝图在 `RM7-W3L3` 也有归档记录。
+302 收尾后，完成 Aurana 私聊和 Chris 私聊的 `Deal`。实测此时 `Expeditions > Personal drone assembling` 出现，点击 `Start assembling` 后进入 01 阶段。本阶段分别需要压接工具或 27,000 CR、ViBOT Documentation、Chris 的 30,000 CR 债务。
+
+实测 `RM7-W3L4` 防御为 15，使用 15 点 `Porter-lite r4` 完成三轮图案。选新增 `By Hack` 登录，进入 `Files` 下载 `Mantis_Blueprints.vbt`。打开游戏桌面的蓝图，再回装配页对 `ViBOT Documentation` 点击 `Turn In`。`RM7-W3L3` 实测防御为 17，同名文件见社区归档。
+
+工具数量为 0 时可选 27,000 CR 的 `Transfer`，Chris 的债务另付 30,000 CR。三个交付完成后，回 Chris 私聊发送车间对话末尾的回复。实测 02 阶段随后开放 `Rent CUU` 40,000 CR 和 `Rent HANGAR` 15,000 CR。租用后进入准备计时。实际工期仍待租用后确认。
 
 先在装配窗口查看当前与后续阶段，区分物品替代、必须付款、小游戏、计时和需要再次对话的任务。下表同一行的分项均需完成，“或”只表示该项的替代选择。
 
