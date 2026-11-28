@@ -185,7 +185,7 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 5. 保持 `RM7-A2ES` 连接，在 Messenger 逐字键入 Christopher Tong 给出的编号。确认终端显示输入且「添加」变为可用后提交。打开 Natalia Gromova 的对话，发完当前所有回复。实测 August 到 71%，她说会联系地面朋友并回复。
 
 6. 走完开场后复查 `RM7-W3NCP > Files`。实测可复用已有访问并下载 `cedrt-ddab-bckp201751.cr3z`。双击游戏桌面的归档解包，核对生成的 `CEDRT Expedition Check` 文件夹。
-7. 连回 `RM7-A2ES` 并打开 Natalia 对话。实测归档打开后对话自动显示随附 20 个文件的交付记录，任务推进到 79%。继续按信使回信推进。[后续准备](events.md#august-plan)
+7. 连回 `RM7-A2ES` 并打开 Natalia 对话。归档解包后，79% 时的 20 个附件出现在「选择回复」区。点击该回复，等交付消息进入聊天记录，再到 `Notifications > Quests` 确认 August 已到 86%。后续按信使回信推进。[后续准备](events.md#august-plan)
 
 ## Black Ledger
 
