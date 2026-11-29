@@ -89,7 +89,7 @@
 | Living Terraformer | 在 Forum 打开标题含「活的地球化改造机」的主题，实测在 Quests 显示完成 |
 | Terra Matter's Broken Promise | 打开 Terra Matter 相关报道后实测显示 50%。见[Ozren 对话](#terra-matters-broken-promise) |
 | The Pit | 在 Forum 点 `THE PIT`，实测打开「斗坑」主题后，Quests 显示完成 |
-| USOL Housing Scandal | 新闻、Forum 图片 `breakdown_log_arcpoint.jpg`；`URM7-S5L2` 三份住宅转换、外派、库存报告，全部打开 |
+| USOL Housing Scandal | 新闻和论坛附件已实测到 50%。见[附件与报告](#usol-housing-scandal) |
 | Terra Mater | Forum 的 VELA-7 合成牛排主题 |
 | Astrocrop Grows People | Forum 的培育人员主题；旧记录称附件不是完成硬前置 |
 | Neuroscreen Leak | Forum 两张脑图/Neuroscreen 图片，下载并打开 |
@@ -128,9 +128,15 @@ June 已完成的情况下，在 News 打开「火星各区段价格小幅上扬
 
 ## Terra Matter's Broken Promise
 
-打开 Terra Matter 报道后，任务面板实测显示 50%。在游戏 Messenger 打开 Ozren，查看是否有询问 Terra Matter 的选项。实测依序发送询问、提到独立报道、确认收到解释的三项回复。末尾回复发送后，任务面板显示 50%，下一阶段待验证。
+打开 Terra Matter 报道后，任务面板实测显示 50%。在游戏 Messenger 打开 Ozren，查看是否有询问 Terra Matter 的选项。实测依序发送询问、提到独立报道、确认收到解释的三项回复。末尾回复发出时面板为 50%，下一轮复查确认 `DONE`。
 
 社区记录还涉及 `RM7-N2ECP` 的 Ozren 请求文件、`The Peak of Demand` 和 `Orbit-12`。按当轮 Hints、文件列表和实际对话核对这些线索。
+
+## USOL Housing Scandal
+
+1. 在 News 打开尤索尔住房租金报道。在 Forum 打开 `USOL and breakdowns`，找到 `breakdown_log_arcpoint.jpg`，点 `Download` 保存到游戏桌面。
+2. 双击打开游戏桌面的图片，再到 `Notifications > Quests` 复查。实测任务显示 50%。
+3. 社区后续指向 `URM7-S5L2` 的住宅转换、外派和库存报告。实测中转连通该节点后，SAI 显示缺少有效访问及可用工具。取得游戏权限后，按当轮文件列表核对并打开三份报告。
 
 ## Codes and rank checks
 
