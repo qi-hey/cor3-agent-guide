@@ -2,7 +2,7 @@
   "schema_version": 1,
   "game": "COR3",
   "mode": "Deployment",
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "entrypoint": "AGENTS.md",
   "entries": [
     {"id": "advance-roadmap", "status": "unverified", "path": "docs/roadmap.md", "section": "Before each run"},
@@ -89,6 +89,7 @@
     {"id": "sai-state-loading", "status": "verified", "path": "docs/troubleshooting.md", "section": "SAI state loading"},
     {"id": "market-entry", "status": "verified", "path": "docs/troubleshooting.md", "section": "Market entry"},
     {"id": "claim-refresh", "status": "verified", "path": "docs/troubleshooting.md", "section": "Claim and refresh"},
+    {"id": "zero-pledge-signature", "status": "verified", "path": "docs/troubleshooting.md", "section": "Zero-pledge signature"},
     {"id": "account-discount", "status": "unverified", "path": "docs/troubleshooting.md", "section": "Account discount"}
   ]
 }

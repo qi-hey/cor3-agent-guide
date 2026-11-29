@@ -55,6 +55,10 @@ Home Server 显示在线却没有「市场」时，在当前游戏地图选一�
 
 一次 `RM7-S4L1` 委托的 192 CR 押金已扣，旧卡片仍显示可签。切换页签后出现「进行中」，最终领取奖励时核对到原额退回。
 
+## Zero-pledge signature
+
+无押金委托签署后，余额可以保持原数。`RM7-N2L2` 的一次委托签完后列表未立即更新，重开游戏内市场并进入「委托」后出现「进行中」。展开卡片核对目标，继续履行已签合约，最终实测结算 1,274 CR。
+
 ## Account discount
 
 Fragmentary Order 在 2026 年 11 月 17 日公告，Prime Batch 结算会同步 COR3 等级，登录关联账号后自动应用符合条件的等级折扣。[Fragmentary Order 折扣公告](https://x.com/fragorder/status/2122728823322214613)
