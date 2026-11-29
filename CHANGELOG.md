@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- 实测普通刷新恢复 `Access Acquisition` 签署，以及切换市场页签同步已扣押金的委托。
+- 实测 `RM7-S4L3` 连接失败时，继续连接 `URM7-S5L2` 和 `URM7-M` 可进入尤索尔市场。
 - 实测机库筹备中，即使余额达到社区记录的启动资金，`Seed Funding` 卡片仍锁定。
 - 实测新闻触发 `Modest Price Uptick`，在 `RM7-E1L5` 下载并打开供应指令后，任务面板显示完成。
 - 打开两个论坛主题后，在任务面板实测 `Living Terraformer` 和 `The Pit` 完成。
