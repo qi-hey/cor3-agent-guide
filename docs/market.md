@@ -144,15 +144,15 @@
 
 ## Daily Ops
 
-从桌面底栏打开 `Game Center > 日常行动`。`System Log Integrity` 和 [Signal Decode](#信号解码) 都有实测领奖，分别显示 300 CR。完成后核对「所有任务已完成」和当日奖励，按该面板的倒计时等下一批。已完成的行动可能仍显示「重玩」。
+从桌面底栏打开 `Game Center > 日常行动`。实测 `System Log Integrity` 和 [Signal Decode](#信号解码) 均自动发放奖励。日常卡片随连击进度显示奖励，实测有 300 CR，系统日志也曾一次到账 700 CR。完成后核对「所有任务已完成」、当日卡片和实际余额，按该面板的倒计时等下一批。已完成的行动可能仍显示「重玩」。
 
 刚打开面板时，曾短暂出现「新任务已开放」和 `00h 00m 00s`。等当日进度和奖励加载后，再按实际倒计时安排续玩。
 
 ### 系统日志完整性
 
 1. 点 `Start`，对照同批条目的时间、事件名及 `/sector`、`/status` 字段，选出两条格式异常，再点 `Confirm Selection`。
-2. 在 `Format Revision` 各自在对应的行内用 `Fix Error` 选择错误原因。实测过漏写 `/sector`、事件名拼错，以及把 `/status` 的 `OK` 写成 `OKAY`。界面会按所选原因生成修正后的条目。
-3. 点 `Confirm Fixes`，核对修正结果，再点 `Run Re-scan`。实测显示 `Clean` 后，日常页标记完成，余额自动增加 300 CR，同次结算名望不变。结算窗口仍挡住底栏时，用游戏内窗口右上角关闭它。
+2. 在 `Format Revision` 各自在对应的行内用 `Fix Error` 选择错误原因。实测过漏写 `/sector`、事件名拼错、时间戳的秒超过 59，以及把 `/status` 的 `OK` 写成 `OKAY`。事件名拼错选 `Event type is incorrect`，秒数越界选 `Time format is incorrect`。界面会按所选原因生成修正后的条目。
+3. 点 `Confirm Fixes`，核对修正结果，再点 `Run Re-scan`。实测显示 `Clean` 后，日常页标记完成并自动发放 CR，两次结算的名望均未变。结算窗口仍挡住底栏时，点游戏内的 `Close`。
 
 ## 信号解码
 

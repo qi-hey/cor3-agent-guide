@@ -130,6 +130,8 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 
 完成《私事》后的首次检查显示 21%。已确认 Ozren 同意准备情报，并要求玩家与 ChuckTheFerry 敲定交易。法典里的「2：脆弱交易」个人日志会确认交易已获批准。再次打开 Chuck 的对话时，本次尚无新的回复选项。
 
+复查时任务面板显示 29%。连通 `D4RK RM7EG` 后，通过游戏浏览器的书签进入 `4D4RK JUMP3RS.net`，再选左侧 `ChuckTheFerry` 才会显示对话。该进度下实测可查看旧附件和成交消息。复查对话和个人日志时，尚未出现修复要求或倒计时。
+
 社区后续的两笔修复、六小时等待、30,000 CR 或文件分支、紧急协议交付与末段等待见[Fragile deal plan](roadmap.md#fragile-deal-plan)。这些步骤仍待实测，不把末段等待套在当前早期进度上。
 
 ## RM7-ST/A-S4 route
