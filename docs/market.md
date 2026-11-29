@@ -34,6 +34,12 @@
 
 相同奖励的解密委托也可能有不同条款。实测均奖励 838 CR 的委托，有的收 126 CR 押金，有的规定失败扣 46 Market Rep。签署时核对弹窗。
 
+## Decryption strength check
+
+一次 D4RK 解密委托的签约页显示等级 0、失败扣 141 Market Rep。签约后从 `Downloads` 打开 `EB52X` 文件，分析页才显示加密强度 24。现装 `Cypher+ v1.4` 实测强度 20，解密按钮禁用，委托无法交付。
+
+签约页未给出加密强度时，把配装是否达标记为待核对。进行装备升级前先查对应文件格式、当轮市场与整套装机条件。[社区市场归档](https://github.com/3ncy/cor3/blob/main/Market/README.md)列出可处理 `EB52X` 的 `5CRYPt0L 09`，历史价格为 42,250 CR。实际装机强度与报价待核实。
+
 ## Lifetime earnings check
 
 将鼠标悬停在桌面右上角的「余额」按钮。实测提示框显示「累计收入」及对应的 CR 数值。一批委托结算后，该数值的增幅与奖励和退回押金之和相符。查看晋级条件时也要核对名望和当前段位。[段位条件](roadmap.md#completion-and-benefits)
