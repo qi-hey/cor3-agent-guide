@@ -38,7 +38,7 @@
 
 一次 D4RK 解密委托的签约页显示等级 0、失败扣 141 Market Rep。签约后从 `Downloads` 打开 `EB52X` 文件，分析页才显示加密强度 24。现装 `Cypher+ v1.4` 实测强度 20，解密按钮禁用，委托无法交付。
 
-签约页未给出加密强度时，把配装是否达标记为待核对。进行装备升级前先查对应文件格式、当轮市场与整套装机条件。[社区市场归档](https://github.com/3ncy/cor3/blob/main/Market/README.md)列出可处理 `EB52X` 的 `5CRYPt0L 09`，历史价格为 42,250 CR。实际装机强度与报价待核实。
+签约页未给出加密强度时，把配装是否达标记为待核对。进行装备升级前先查对应文件格式、当轮市场与整套装机条件。`5CRYPt0L 09` 在 D4RK 的「Software」实测列出 `.eb52x / .ab52p / .eb54x`，报价 42,250 CR，要求 3.0 CRL，库存 1。装机强度待实测。[社区市场归档](https://github.com/3ncy/cor3/blob/main/Market/README.md)
 
 ## Lifetime earnings check
 
