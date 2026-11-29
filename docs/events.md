@@ -80,12 +80,12 @@
 
 ## News and micro quests
 
-下面是历史事件的查漏清单，全部需对照当前 News、Forum、Hints 和完成状态。名称、下载按钮或任务阶段不符时记录实际差异；完成后只把真正领取的碎片记为已得。
+下面是历史事件的查漏清单。对照当前 News、Forum、Hints 和完成状态，并在碎片界面核对领取结果。
 
 | 任务 | 社区所列主要触发 |
 | --- | --- |
 | Modest Price Uptick | 打开新闻；`RM7-E1L5` 的供应指令、`RM7-S4L4` 的广播、`RM7-S4L2` 的媒体盘；对应 June，媒体盘后社区约五小时 |
-| Lunar Arcade | 打开相应新闻 |
+| Lunar Arcade | 在 News 打开标题以 `Lunar Arcade has launched` 开头的新闻，再到 `Notifications > Quests` 核对。本次实测显示 `DONE` |
 | Living Terraformer | 阅读对应 Forum 主题；导出含大段剧情，最终触发需按当前 Hints 核对 |
 | Terra Matter's Broken Promise | `RM7-N2ECP` 的 Ozren 请求文件、Ozren 对话；卡住时补读 Peak of Demand、Orbit-12 和本新闻 |
 | The Pit | 打开相应 Forum 主题 |
