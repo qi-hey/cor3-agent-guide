@@ -8,18 +8,22 @@
 
 实测 `RM7-W3L4` 防御为 15，使用 15 点 `Porter-lite r4` 完成三轮图案。选新增 `By Hack` 登录，进入 `Files` 下载 `Mantis_Blueprints.vbt`。打开游戏桌面的蓝图，再回装配页对 `ViBOT Documentation` 点击 `Turn In`。`RM7-W3L3` 实测防御为 17，同名文件见社区归档。
 
-工具数量为 0 时可选 27,000 CR 的 `Transfer`，Chris 的债务另付 30,000 CR。三个交付完成后，回 Chris 私聊发送车间对话末尾的回复。实测 02 阶段随后开放 `Rent CUU` 40,000 CR 和 `Rent HANGAR` 15,000 CR。租用后进入准备计时。实际工期仍待租用后确认。
+工具数量为 0 时可选 27,000 CR 的 `Transfer`，Chris 的债务另付 30,000 CR。三个交付完成后，回 Chris 私聊发送车间对话末尾的回复。实测 02 阶段随后开放 `Rent CUU` 40,000 CR 和 `Rent HANGAR` 15,000 CR。
 
 先在装配窗口查看当前与后续阶段，区分物品替代、必须付款、小游戏、计时和需要再次对话的任务。下表同一行的分项均需完成，“或”只表示该项的替代选择。
 
 实测在 02 阶段可以点开 `Seed Funding` 卡片查看状态。车间尚未租用时，03 显示 `Locked Stage`，等待上一阶段完成后才会显示可交付项。
+
+## Hangar rental
+
+在 `Expeditions > Personal drone assembling` 的第二阶段复核价格和可用余额。实测点 `Rent HANGAR` 立即扣除 15,000 CR，并启动约 20 小时的准备倒计时。界面提示倒计时结束后回去找 Chris。期间可做区域委托，为 `Seed Funding` 和后续材料筹备资金。
 
 ## Assembly stages
 
 | 阶段 | 物品、动作及现金替代 | 提前准备与等待 |
 | --- | --- | --- |
 | 01 FARLINE Universal Crimper | 工具一把或 27,000 CR；另付 Chris 债务 30,000 CR，交剧情文档 | 蓝图/Viibot 文档要先打开，完毕回 Chris |
-| 02 Workshop Selection | CUU 40,000 CR，或 Hangar 15,000 CR | 社区记录 CUU 约 4 小时，Hangar 约 20 小时；后续差异未确认 |
+| 02 Workshop Selection | CUU 40,000 CR，或 Hangar 15,000 CR | Hangar 实测约 20 小时，结束后找 Chris。CUU 约 4 小时是社区记录 |
 | 03 Seed Funding | 10,000 CR | 付款后核对新对话和第四阶段 |
 | 04 Forged Drone License | `RM7-A2ES` 下载 `TRN_OPERATOR_L3.JJQV`，解密后回传处理结果 | `.JJQV` 套件、目标访问、矩形分区小游戏和审批等待 |
 | 05 Worker Clothing | 帽子 3 + 靴子 3 或 23,000 CR；两种能量棒各 3 或 47,000 CR；High-load auxiliary cable 2 或 82,000 CR | 小件别提前卖掉，分别核对三项交付 |
@@ -85,7 +89,7 @@
 
 ## Timers and flight
 
-1. 归档里的 CUU 4 小时、Hangar 20 小时、总装 8 小时、实飞测试 20 小时只表示各自的近似等待。资料混合旧版本，不据此给玩家承诺整体工期，也不把可能重叠的计时重复相加。
+1. Hangar 实测约 20 小时。归档里的 CUU 4 小时、总装 8 小时、实飞测试 20 小时分别是各步骤的近似等待。安排进度时按已经启动的计时和可并行的任务估算。
 2. 每次提交后确认下一阶段状态、Chris 对话与具体倒计时。官方 2026-07-23 说明阶段会等待真实的计时、小游戏或后续动作；只点按钮不代表已经完成。
 3. 登记后检查是否真正开放普通无人机远征。按剧情选一次安全任务，回程完成 Chris 的维修和充电教学，再核对 `Wings of Mars` 和成就。
 4. 给 304 保留足够耐久和至少 30 电池的准备预算，避免主线设备准备好却因无人机仍在普通出勤而耽误投送。无任务价值的远征不要盖过即将可做的主线。

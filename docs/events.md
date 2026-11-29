@@ -19,9 +19,11 @@
 5. 去 `RM7-W3NCP` 下载并打开 `cedrt-ddab-bckp201751.cr3z`，检查解出的 `CEDRT Expedition Check` 文件夹。连回 `RM7-A2ES` 打开 Natalia 对话，在「选择回复」点击挂有 20 个附件的选项。实测消息进入聊天记录后，任务由 79% 到 86%。
 6. 社区记录这次交付后约五小时完成。保存实际发送时间，再查看 Chris、Natalia、Quests 和碎片。本次交付后界面未显示倒计时。
 
-已实测开场、远征备份解包和 86% 的附件交付。下一步检查 Natalia 的实际回复和任务面板。[August tablet](story.md#august-tablet)
+实测附件交付后连回 `RM7-A2ES`，在 Natalia 对话里选择询问新消息的回复，继续点击每个新出现的回复。最后一条进入聊天记录后，任务面板显示 August `DONE`、September 11%。本次结算余额未变。[August tablet](story.md#august-tablet)
 
 ## September plan
+
+实测 August 完成后，September 显示 11%。当时提示面板显示下一步尚未开放，Chris 和 Chuck 对话也没有新的选项。后续可连回 `RM7-A2ES` 复查 Natalia 的回信。
 
 1. August 完成后连 `RM7-A2ES`，与 Natalia 对话，打开她发来的照片，再向 Chris 汇报。
 2. 获取武器包有两条社区路线：`D4RK RM7MI > Market > Gear` 购买 `Weapon Drop`，或在连接 `D4RK RM7EG` 后找站内 Chuck，帮他把 `data_recover_54124.dat` 上传到 `URM7-S5L2`。先核对购买价格和已有上传访问再选。

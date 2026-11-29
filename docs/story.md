@@ -189,7 +189,8 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 5. 保持 `RM7-A2ES` 连接，在 Messenger 逐字键入 Christopher Tong 给出的编号。确认终端显示输入且「添加」变为可用后提交。打开 Natalia Gromova 的对话，发完当前所有回复。实测 August 到 71%，她说会联系地面朋友并回复。
 
 6. 走完开场后复查 `RM7-W3NCP > Files`。实测可复用已有访问并下载 `cedrt-ddab-bckp201751.cr3z`。双击游戏桌面的归档解包，核对生成的 `CEDRT Expedition Check` 文件夹。
-7. 连回 `RM7-A2ES` 并打开 Natalia 对话。归档解包后，79% 时的 20 个附件出现在「选择回复」区。点击该回复，等交付消息进入聊天记录，再到 `Notifications > Quests` 确认 August 已到 86%。后续按信使回信推进。[后续准备](events.md#august-plan)
+7. 连回 `RM7-A2ES` 并打开 Natalia 对话。归档解包后，79% 时的 20 个附件出现在「选择回复」区。点击该回复，等交付消息进入聊天记录，再到 `Notifications > Quests` 确认 August 已到 86%。
+8. Natalia 回信后，依次选择询问新消息及后续回复。实测走完该段对话后，August 显示 `DONE`，September 开放且显示 11%。[后续准备](events.md#september-plan)
 
 ## Black Ledger
 
@@ -215,7 +216,7 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 
 接取 `IP Cleanup` 前，核对市场和地图使用的节点名称。一次在地图搜索委托所写的 `D4RK T43272` 返回 `0/0`。可连通的 `B43272N` 仍需分别核对访问。另一笔委托的 `D4RK RM7CE` 可连通，SAI 显示类型 `D4RK T4`、防御 15 且暂无有效访问。
 
-`D4RK RM7EG` 曾出现 Decrypt & Extract 委托。接单前打开游戏 SAI，实测防御为 15，且未显示有效访问。先核对能否取得游戏访问，再决定是否接单。
+`D4RK RM7EG` 曾出现 Decrypt & Extract 委托。接单前打开游戏 SAI，实测该节点为 `D4RK T4`，防御 15。单装 `D-Badger v2.2` 并开机后，该节点仍显示没有可用工具和有效访问。接单前核对目标节点的实际访问卡及工具列表。
 
 ## D4RK via RM7-E1SCP
 
