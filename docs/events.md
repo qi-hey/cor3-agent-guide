@@ -87,7 +87,7 @@
 | Modest Price Uptick | June 已完成时，实测打开新闻并在 `RM7-E1L5` 取得供应指令后完成。见[实测步骤](#modest-price-uptick) |
 | Lunar Arcade | 在 News 打开标题以 `Lunar Arcade has launched` 开头的新闻，再到 `Notifications > Quests` 核对。本次实测显示 `DONE` |
 | Living Terraformer | 在 Forum 打开标题含「活的地球化改造机」的主题，实测在 Quests 显示完成 |
-| Terra Matter's Broken Promise | 打开 Terra Mater 相关报道后实测显示 50%。社区后续涉及 `RM7-N2ECP` 的 Ozren 请求文件、Ozren 对话、Peak of Demand 和 Orbit-12 |
+| Terra Matter's Broken Promise | 打开 Terra Matter 相关报道后实测显示 50%。见[Ozren 对话](#terra-matters-broken-promise) |
 | The Pit | 在 Forum 点 `THE PIT`，实测打开「斗坑」主题后，Quests 显示完成 |
 | USOL Housing Scandal | 新闻、Forum 图片 `breakdown_log_arcpoint.jpg`；`URM7-S5L2` 三份住宅转换、外派、库存报告，全部打开 |
 | Terra Mater | Forum 的 VELA-7 合成牛排主题 |
@@ -125,6 +125,12 @@ June 已完成的情况下，在 News 打开「火星各区段价格小幅上扬
 在游戏地图连通 `RM7-E1L5` 后，用已有的 `Task Access` 打开 `Files`。下载与提示一致的 AVEN 供应指令，在游戏桌面打开文档，再到 `Notifications > Quests` 核对 `DONE`。
 
 社区旧路线还列有 `RM7-S4L4` 广播与 `RM7-S4L2` 媒体盘，并记录媒体盘后约五小时的等待。June 仍在进行时按当轮 Hints 核对。详见 [June](story.md#june)。
+
+## Terra Matter's Broken Promise
+
+打开 Terra Matter 报道后，任务面板实测显示 50%。在游戏 Messenger 打开 Ozren，查看是否有询问 Terra Matter 的选项。实测依序发送询问、提到独立报道、确认收到解释的三项回复。末尾回复发送后，任务面板显示 50%，下一阶段待验证。
+
+社区记录还涉及 `RM7-N2ECP` 的 Ozren 请求文件、`The Peak of Demand` 和 `Orbit-12`。按当轮 Hints、文件列表和实际对话核对这些线索。
 
 ## Codes and rank checks
 
