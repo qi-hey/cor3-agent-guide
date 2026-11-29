@@ -110,6 +110,12 @@ Torque 恢复 `Available` 后再次完成同一低风险取物合约，实扣尾
 
 回 Home `Hire` 等数值加载，实测此次结算后可靠度增加 0.2。单次回程结果和战利品以当轮界面为准。
 
+## Failed expedition archive
+
+一次 Havoc 的 `Skylift Remains / Item Retrieval` 低风险远征结束后，「进行中的远征」已空。切到「突袭档案」，找到本趟记录，核对结果与状态分别为「失败」和「已完成」。点「阅读更多」核对合同和远征详情，再到仓库信箱检查有没有可领取的战利品。
+
+该趟实测只扣已付的 840 CR 预付款。详情无尾款付款入口，信箱无新增待领战利品，Home `Hire` 显示的可靠度与出发前相同。每趟按档案结果、余额和信箱分别核对。
+
 ## USOL Hire availability
 
 从 `URM7-M` 地图面板的箱子进入尤索尔市场，再打开 `Hire > Mercenary`。一次实测页头 CRL 为 1.0，雇佣可靠度为 0.3。列表只有标为 `Elite Mercenary` 的 Vector，状态为 `TERMS ISSUED`，详情无可用雇佣按钮。
