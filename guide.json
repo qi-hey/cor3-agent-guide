@@ -66,6 +66,7 @@
     {"id": "market-jobs", "status": "verified", "path": "docs/market.md", "section": "Market Job"},
     {"id": "lifetime-earnings-check", "status": "verified", "path": "docs/market.md", "section": "Lifetime earnings check"},
     {"id": "regional-markets", "status": "verified", "path": "docs/market.md", "section": "Regional markets"},
+    {"id": "usol-job-rollover", "status": "verified", "path": "docs/market.md", "section": "Regional markets"},
     {"id": "regional-data-upload", "status": "verified", "path": "docs/market.md", "section": "Data Upload"},
     {"id": "hire-reliability", "status": "verified", "path": "docs/market.md", "section": "Hire reliability"},
     {"id": "expedition-settlement", "status": "verified", "path": "docs/market.md", "section": "Expedition settlement"},
