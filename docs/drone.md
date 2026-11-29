@@ -18,6 +18,10 @@
 
 在 `Expeditions > Personal drone assembling` 的第二阶段复核价格和可用余额。实测点 `Rent HANGAR` 立即扣除 15,000 CR，并启动约 20 小时的准备倒计时。界面提示倒计时结束后回去找 Chris。期间可做区域委托，为 `Seed Funding` 和后续材料筹备资金。
 
+## Seed Funding lock
+
+机库进入准备倒计时后，打开第三阶段 `Seed Funding` 仍显示 `Locked Stage`。余额达到社区记录的 10,000 CR 后实测状态相同。计时结束后找 Chris，再打开第三阶段核对实际金额和提交选项。
+
 ## Assembly stages
 
 | 阶段 | 物品、动作及现金替代 | 提前准备与等待 |
