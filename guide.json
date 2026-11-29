@@ -71,6 +71,7 @@
     {"id": "hire-reliability", "status": "verified", "path": "docs/market.md", "section": "Hire reliability"},
     {"id": "expedition-settlement", "status": "verified", "path": "docs/market.md", "section": "Expedition settlement"},
     {"id": "expedition-repeat-hire", "status": "verified", "path": "docs/market.md", "section": "Repeat hire"},
+    {"id": "expedition-partial-success", "status": "verified", "path": "docs/market.md", "section": "Partial success settlement"},
     {"id": "usol-hire-availability", "status": "verified", "path": "docs/market.md", "section": "USOL Hire availability"},
     {"id": "decrypt-and-extract", "status": "verified", "path": "docs/market.md", "section": "Decrypt & Extract"},
     {"id": "loadout-power", "status": "verified", "path": "docs/market.md", "section": "Loadout and power"},
