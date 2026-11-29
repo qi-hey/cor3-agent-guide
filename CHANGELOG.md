@@ -2,6 +2,9 @@
 
 ## 2026-11-29
 
+- 实测新闻触发 `Modest Price Uptick`，在 `RM7-E1L5` 下载并打开供应指令后，任务面板显示完成。
+- 打开两个论坛主题后，在任务面板实测 `Living Terraformer` 和 `The Pit` 完成。
+- 验证 `RM7-S4L4` 换装后恢复已有访问并结算 D4RK 上传委托，补充桌面累计收入的查看入口。
 - 实测 303 租用 Hangar 扣除 15,000 CR，启动约 20 小时的车间准备计时，结束后回找 Chris。
 - 实测 `RM7-S4L1` 的 ZIP 源文件在 Downloads 显示为 EB52X，解密得到委托要求的 PNG 并结算。
 - 实测完成 August 附件交付后的 Natalia 对话，确认任务结算并开启 September。

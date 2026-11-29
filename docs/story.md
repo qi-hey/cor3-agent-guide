@@ -132,6 +132,8 @@ Messenger 内的 CORIE 数据库支持 `PERSON 名 姓` 查询。实测 `PERSON 
 
 复查时任务面板显示 29%。连通 `D4RK RM7EG` 后，通过游戏浏览器的书签进入 `4D4RK JUMP3RS.net`，再选左侧 `ChuckTheFerry` 才会显示对话。该进度下实测可查看旧附件和成交消息。复查对话和个人日志时，尚未出现修复要求或倒计时。
 
+游戏地址栏出现「页面未找到」时，保持 `D4RK RM7EG` 连通，点 `4D4RK JUMP3RS.net` 书签即可重新打开本站内对话。
+
 社区后续的两笔修复、六小时等待、30,000 CR 或文件分支、紧急协议交付与末段等待见[Fragile deal plan](roadmap.md#fragile-deal-plan)。这些步骤仍待实测，不把末段等待套在当前早期进度上。
 
 ## RM7-ST/A-S4 route
