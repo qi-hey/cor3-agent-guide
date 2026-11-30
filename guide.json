@@ -2,7 +2,7 @@
   "schema_version": 1,
   "game": "COR3",
   "mode": "Deployment",
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "entrypoint": "AGENTS.md",
   "entries": [
     {"id": "advance-roadmap", "status": "unverified", "path": "docs/roadmap.md", "section": "Before each run"},
