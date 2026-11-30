@@ -225,4 +225,4 @@ Home 的 `RM7-E1L3` 一笔 `Access Acquisition` 上传委托可复用已有 `Tas
 1. 点 `Get Signal`，观察脉冲长度和停顿。连续短条画出的一组长脉冲算一个 `L`。
 2. 点 `Select Encoding`，选与波形对应的编码。有明显组间停顿的 `Morse Numeric (0-9)` 每五个脉冲是一位数字。间隔较均匀的 `Binary Numeric` 每四个脉冲是一位数字，短脉冲 `S` 对应 `0`，长脉冲 `L` 对应 `1`。例如 `S L S L` 是 `0101`，对应数字 `5`。
 3. 点 `Decode Signal`，按编码表逐组读取，核对输入框旁要求的数字位数。实测有三位数的二进制关卡，对应十二个脉冲。
-4. 输入当前信号对应的数字，点 `Confirm Code`。两种编码均实测显示 `DECODE STATUS: VERIFIED` 和 300 CR，日常面板标记完成，余额自动增加。
+4. 输入当前信号对应的数字，点 `Confirm Code`。两种编码均实测显示 `DECODE STATUS: VERIFIED`，日常面板标记完成，余额自动增加。基础奖励实测 300 CR，连击显示 `x1.25` 时实测到账 375 CR。

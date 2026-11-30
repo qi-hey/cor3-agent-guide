@@ -22,13 +22,15 @@
 
 机库进入准备倒计时后，打开第三阶段 `Seed Funding` 仍显示 `Locked Stage`。余额达到社区记录的 10,000 CR 后实测状态相同。计时结束后找 Chris，再打开第三阶段核对实际金额和提交选项。
 
+实测 Hangar 倒计时结束时，Chris 在通知和信使里确认基础材料保证金为 **10,000 CR**。装配页在同页刷新、读完该消息及游戏内重新开机后，仍显示第 2/15 阶段，`Seed Funding` 仍为 `Locked Stage`。付款入口尚未出现。复查时分别核对 Chris 的最新消息、装配阶段与实际扣款，再继续许可证阶段。
+
 ## Assembly stages
 
 | 阶段 | 物品、动作及现金替代 | 提前准备与等待 |
 | --- | --- | --- |
 | 01 FARLINE Universal Crimper | 工具一把或 27,000 CR；另付 Chris 债务 30,000 CR，交剧情文档 | 蓝图/Viibot 文档要先打开，完毕回 Chris |
 | 02 Workshop Selection | CUU 40,000 CR，或 Hangar 15,000 CR | Hangar 实测约 20 小时，结束后找 Chris。CUU 约 4 小时是社区记录 |
-| 03 Seed Funding | 10,000 CR | 付款后核对新对话和第四阶段 |
+| 03 Seed Funding | Chris 实测报价 10,000 CR | 付款入口待开放，付款后核对新对话和第四阶段 |
 | 04 Forged Drone License | `RM7-A2ES` 下载 `TRN_OPERATOR_L3.JJQV`，解密后回传处理结果 | `.JJQV` 套件、目标访问、矩形分区小游戏和审批等待 |
 | 05 Worker Clothing | 帽子 3 + 靴子 3 或 23,000 CR；两种能量棒各 3 或 47,000 CR；High-load auxiliary cable 2 或 82,000 CR | 小件别提前卖掉，分别核对三项交付 |
 | 06 Superconductor | Nergalium-79-B slab 1 或 63,000 CR；Core tech NIC "Nano" package 1 + Water vial 3 + Artificial milk 3 或 72,000 CR | 纳米组件、水和奶属于一组替代条件 |
