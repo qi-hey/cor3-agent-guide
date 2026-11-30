@@ -24,6 +24,8 @@
 
 实测 Hangar 倒计时结束时，Chris 在通知和信使里确认基础材料保证金为 **10,000 CR**。装配页在同页刷新、读完该消息及游戏内重新开机后，仍显示第 2/15 阶段，`Seed Funding` 仍为 `Locked Stage`。付款入口尚未出现。复查时分别核对 Chris 的最新消息、装配阶段与实际扣款，再继续许可证阶段。
 
+重新进入游戏后，`Quests` 实测显示 `Wings of Mars` 为 18%，装配页仍在第 2/15 阶段。以 `Seed Funding` 卡片上的付款入口判断启动资金能否交付。
+
 ## Assembly stages
 
 | 阶段 | 物品、动作及现金替代 | 提前准备与等待 |
@@ -50,7 +52,7 @@
 
 ## RM7-A2ES access precheck
 
-在 02 阶段实测连通防御 20 的 `RM7-A2ES`，复用已有的 `Task Access` 进入 `Files`。当轮列表里没有 `TRN_OPERATOR_L3.JJQV`。完成 `Seed Funding` 后，先用当前任务访问复查文件与权限，再考虑采购访问工具。
+在 02 阶段实测连通防御 20 的 `RM7-A2ES`，复用已有的 `Task Access` 进入 `Files`。Hangar 倒计时结束后，标有 `NEW` 的任务访问也能打开文件列表，`TRN_OPERATOR_L3.JJQV` 尚未显示。完成 `Seed Funding` 后，先用当前任务访问复查文件与权限，再考虑采购访问工具。
 
 ## Materials to reserve
 

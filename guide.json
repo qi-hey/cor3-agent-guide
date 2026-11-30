@@ -43,6 +43,7 @@
     {"id": "august-plan", "status": "partial", "path": "docs/events.md", "section": "August plan"},
     {"id": "september-plan", "status": "unverified", "path": "docs/events.md", "section": "September plan"},
     {"id": "terra-matter-broken-promise", "status": "verified", "path": "docs/events.md", "section": "Terra Matter's Broken Promise"},
+    {"id": "terra-mater", "status": "verified", "path": "docs/events.md", "section": "Terra Mater"},
     {"id": "usol-housing-scandal", "status": "partial", "path": "docs/events.md", "section": "USOL Housing Scandal"},
     {"id": "october-plan", "status": "unverified", "path": "docs/events.md", "section": "October plan"},
     {"id": "november-plan", "status": "unverified", "path": "docs/events.md", "section": "November plan"},

@@ -90,7 +90,7 @@
 | Terra Matter's Broken Promise | 打开 Terra Matter 相关报道后实测显示 50%。见[Ozren 对话](#terra-matters-broken-promise) |
 | The Pit | 在 Forum 点 `THE PIT`，实测打开「斗坑」主题后，Quests 显示完成 |
 | USOL Housing Scandal | 新闻和论坛附件已实测到 50%。见[附件与报告](#usol-housing-scandal) |
-| Terra Mater | Forum 的 VELA-7 合成牛排主题 |
+| Terra Mater | 实测打开 Forum 的 VELA-7 合成牛排主题后确认完成。见 [Terra Mater](#terra-mater) |
 | Astrocrop Grows People | Forum 的培育人员主题；旧记录称附件不是完成硬前置 |
 | Neuroscreen Leak | Forum 两张脑图/Neuroscreen 图片，下载并打开 |
 | The Peak of Demand | 先推进 Private Matters 的 Chuck 会话；连 D4RK 后在剧情站完成对应对话 |
@@ -131,6 +131,10 @@ June 已完成的情况下，在 News 打开「火星各区段价格小幅上扬
 打开 Terra Matter 报道后，任务面板实测显示 50%。在游戏 Messenger 打开 Ozren，查看是否有询问 Terra Matter 的选项。实测依序发送询问、提到独立报道、确认收到解释的三项回复。末尾回复发出时面板为 50%，下一轮复查确认 `DONE`。
 
 社区记录还涉及 `RM7-N2ECP` 的 Ozren 请求文件、`The Peak of Demand` 和 `Orbit-12`。按当轮 Hints、文件列表和实际对话核对这些线索。
+
+## Terra Mater
+
+从游戏桌面打开 `Forum`，点标题含 `VELA-7` 和「牛排」的主题。实测随后在 `Notifications > Quests` 看到 `Terra Mater` 显示「完成」。
 
 ## USOL Housing Scandal
 
