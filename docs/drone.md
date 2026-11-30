@@ -26,6 +26,8 @@
 
 重新进入游戏后，`Quests` 实测显示 `Wings of Mars` 为 18%，装配页仍在第 2/15 阶段。以 `Seed Funding` 卡片上的付款入口判断启动资金能否交付。
 
+下一批 Home 委托刷新后再次进入游戏，装配仍为 2/15，第三阶段显示 `Locked Stage`，Chris 没有新的回复选项。保留 10,000 CR，等游戏出现付款入口再交付。[社区 Chris 对话归档](https://github.com/3ncy/cor3/blob/main/Messenger/Christopher%20Tong/README.md#drone-assembling)（2026-11-30 复查）将许可证说明和后续法典记录列在付款之后，这两项仍待实测。
+
 ## Assembly stages
 
 | 阶段 | 物品、动作及现金替代 | 提前准备与等待 |

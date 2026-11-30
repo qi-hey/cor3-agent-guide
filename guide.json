@@ -19,6 +19,7 @@
     {"id": "hangar-rental", "status": "verified", "path": "docs/drone.md", "section": "Hangar rental"},
     {"id": "seed-funding-lock", "status": "verified", "path": "docs/drone.md", "section": "Seed Funding lock"},
     {"id": "seed-funding-price-notice", "status": "verified", "path": "docs/drone.md", "section": "Seed Funding lock"},
+    {"id": "seed-funding-refresh-check", "status": "verified", "path": "docs/drone.md", "section": "Seed Funding lock"},
     {"id": "drone-stages", "status": "partial", "path": "docs/drone.md", "section": "Assembly stages"},
     {"id": "drone-materials", "status": "unverified", "path": "docs/drone.md", "section": "Materials to reserve"},
     {"id": "drone-budget", "status": "unverified", "path": "docs/drone.md", "section": "Budget and choices"},
