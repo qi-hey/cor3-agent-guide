@@ -68,3 +68,5 @@ Fragmentary Order 在 2026 年 11 月 17 日公告，Prime Batch 结算会同步
 游戏内 `Information note > Ranks` 列有 Early Deployment 优先级和等级要求。实测面板显示 Pathfinder 可在 Renown 13 时自动获得，也可通过剧情推进获得。
 
 这是当时面板的观察，不应当作“只需 13 名望”的完整承诺。2026-11-28 查得的社区等级表还列首个 Deployment 任务和累计信用点指标，见[等级与结算核对](roadmap.md#completion-and-benefits)。当前余额、累计赚取和累计流转须分别确认；305、活动个人码和等级自动折扣也分别核对。
+
+2026-12-01 复查游戏内 Ranks 面板。Foundation 显示低优先级 `Early Deployment`。本次面板未列出账号专属的 Fragmentary Order 折扣金额，实际资格仍待核对。

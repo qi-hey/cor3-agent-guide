@@ -101,6 +101,6 @@
     {"id": "market-entry", "status": "verified", "path": "docs/troubleshooting.md", "section": "Market entry"},
     {"id": "claim-refresh", "status": "verified", "path": "docs/troubleshooting.md", "section": "Claim and refresh"},
     {"id": "zero-pledge-signature", "status": "verified", "path": "docs/troubleshooting.md", "section": "Zero-pledge signature"},
-    {"id": "account-discount", "status": "unverified", "path": "docs/troubleshooting.md", "section": "Account discount"}
+    {"id": "account-discount", "status": "partial", "path": "docs/troubleshooting.md", "section": "Account discount"}
   ]
 }
