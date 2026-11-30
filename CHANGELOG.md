@@ -5,6 +5,7 @@
 - 实测 `RM7-N2L2` 的 USOL `IP Cleanup`：确认工具授予访问和 13 点防御，在 SAI 中移除指定 IP 后按 `Info > Complete` 领取 1,274 CR、退回 446 CR 押金并获得 102 Market Rep。
 - 补充 Home 新委托的前置核对。按任务类型核对游戏访问、装备和失败条款，独立解密的文件可能在签署后下发。
 - 复查 `URM7-M` 与 `D4RK RM7MI` 区域市场，记录 `RM7-S4L3` 的 USOL `Log Deletion` 签署扣款与 SAI 无工具/凭据卡点；同步记录当前 Ranks 面板未显示账号专属 Fragmentary Order 折扣金额。
+- 补查 `RM7-S4L3` 和 `RM7-N1L1`，记录已签单的日志操作卡点与未签单的日志访问卡点。
 
 ## 2026-11-30
 
