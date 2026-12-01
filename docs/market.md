@@ -240,6 +240,8 @@ Home 的 `RM7-E1L3` 一笔 `Access Acquisition` 上传委托可复用已有 `Tas
 2. 在 `Format Revision` 各自在对应的行内用 `Fix Error` 选择错误原因。实测过漏写 `/sector`、事件名拼错、时间戳的秒超过 59，以及把 `/status` 的 `OK` 写成 `OKAY`。事件名拼错选 `Event type is incorrect`，秒数越界选 `Time format is incorrect`。界面会按所选原因生成修正后的条目。
 3. 点 `Confirm Fixes`，核对修正结果，再点 `Run Re-scan`。实测显示 `Clean` 后，日常页标记完成并自动发放 CR，两次结算的名望均未变。结算窗口仍挡住底栏时，点游戏内的 `Close`。
 
+同一行可以多选错误原因。实测一行同时出现秒数越界和 `/sector` 超出 `1..256`，勾选 `Time format is incorrect` 与 `/sector parameter is incorrect`，另一行勾选错误的 `/status`，复扫返回 `Clean` 并到账 375 CR。只勾一种错误时，预览也可能恢复该行的全部字段。提交前核对每行高亮的错误原因和实际异常数量。
+
 ## 信号解码
 
 1. 点 `Get Signal`，观察脉冲长度和停顿。连续短条画出的一组长脉冲算一个 `L`。
