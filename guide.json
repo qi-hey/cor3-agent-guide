@@ -97,6 +97,7 @@
     {"id": "daily-ops-signal-decode", "status": "verified", "path": "docs/market.md", "section": "信号解码"},
     {"id": "ice-wall-pattern", "status": "verified", "path": "docs/puzzles.md", "section": "ICE WALL pattern"},
     {"id": "terminal-configuration", "status": "verified", "path": "docs/puzzles.md", "section": "Terminal configuration"},
+    {"id": "paid-terminal-access", "status": "partial", "path": "docs/puzzles.md", "section": "Terminal configuration"},
     {"id": "ghost-protocol-config", "status": "verified", "path": "docs/puzzles.md", "section": "Ghost Protocol config"},
     {"id": "puzzle-cooldown", "status": "verified", "path": "docs/puzzles.md", "section": "Timer and cooldown"},
     {"id": "node-challenge-retries", "status": "verified", "path": "docs/puzzles.md", "section": "Node challenge retries"},
