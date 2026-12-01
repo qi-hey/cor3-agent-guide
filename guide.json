@@ -23,6 +23,7 @@
     {"id": "seed-funding-dialogue-handoff", "status": "verified", "path": "docs/drone.md", "section": "Seed Funding lock"},
     {"id": "drone-license-download", "status": "verified", "path": "docs/drone.md", "section": "Seed Funding lock"},
     {"id": "drone-stages", "status": "partial", "path": "docs/drone.md", "section": "Assembly stages"},
+    {"id": "drone-worker-clothing-cash", "status": "verified", "path": "docs/drone.md", "section": "Assembly stages"},
     {"id": "drone-materials", "status": "unverified", "path": "docs/drone.md", "section": "Materials to reserve"},
     {"id": "drone-budget", "status": "unverified", "path": "docs/drone.md", "section": "Budget and choices"},
     {"id": "drone-license-puzzle", "status": "verified", "path": "docs/drone.md", "section": "License puzzle preparation"},
