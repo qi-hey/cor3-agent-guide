@@ -2,6 +2,7 @@
 
 ## 2026-12-01
 
+- 实测委托结算后晋升 Pathfinder，区分授衔与账号折扣；补充 IP 委托的 SAI Transit 名单操作，避免因没有单独 IP 标签而漏做。
 - 实测许可证分区解密、通过已有 Task Access 回传、提交申请并领取，装配进入第五阶段；补充拖动反馈延迟与分批核对计数的方法。
 - 实测补完 Chris 的两条回复后开放 Seed Funding，支付 10,000 CR 后已有任务访问可下载许可证文件。
 - 实测 `RM7-N2L2` 的 USOL `IP Cleanup`：确认工具授予访问和 13 点防御，在 SAI 中移除指定 IP 后按 `Info > Complete` 领取 1,274 CR、退回 446 CR 押金并获得 102 Market Rep。

@@ -63,6 +63,7 @@
     {"id": "parallel-work-plan", "status": "unverified", "path": "docs/roadmap.md", "section": "Parallel work"},
     {"id": "rank-benefits-plan", "status": "unverified", "path": "docs/roadmap.md", "section": "Completion and benefits"},
     {"id": "pathfinder-renown-check", "status": "verified", "path": "docs/roadmap.md", "section": "Completion and benefits"},
+    {"id": "pathfinder-promotion", "status": "verified", "path": "docs/roadmap.md", "section": "Completion and benefits"},
     {"id": "research-sources", "status": "unverified", "path": "docs/roadmap.md", "section": "Sources"},
     {"id": "d4rk-route", "status": "partial", "path": "docs/story.md", "section": "D4RK route"},
     {"id": "d4rk-e1scp-transit-route", "status": "verified", "path": "docs/story.md", "section": "D4RK via RM7-E1SCP"},
