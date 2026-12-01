@@ -54,6 +54,8 @@
     {"id": "december-plan", "status": "unverified", "path": "docs/events.md", "section": "December plan"},
     {"id": "reader-repair-plan", "status": "unverified", "path": "docs/events.md", "section": "Reader repair preparation"},
     {"id": "news-micro-quests", "status": "partial", "path": "docs/events.md", "section": "News and micro quests"},
+    {"id": "astrocrop-grows-people", "status": "verified", "path": "docs/events.md", "section": "News and micro quests"},
+    {"id": "neuroscreen-leak", "status": "verified", "path": "docs/events.md", "section": "News and micro quests"},
     {"id": "modest-price-uptick", "status": "verified", "path": "docs/events.md", "section": "Modest Price Uptick"},
     {"id": "event-availability", "status": "unverified", "path": "docs/events.md", "section": "Event availability"},
     {"id": "august-tablet", "status": "verified", "path": "docs/story.md", "section": "August tablet"},

@@ -91,8 +91,8 @@
 | The Pit | 在 Forum 点 `THE PIT`，实测打开「斗坑」主题后，Quests 显示完成 |
 | USOL Housing Scandal | 新闻和论坛附件已实测到 50%。见[附件与报告](#usol-housing-scandal) |
 | Terra Mater | 实测打开 Forum 的 VELA-7 合成牛排主题后确认完成。见 [Terra Mater](#terra-mater) |
-| Astrocrop Grows People | Forum 的培育人员主题；旧记录称附件不是完成硬前置 |
-| Neuroscreen Leak | Forum 两张脑图/Neuroscreen 图片，下载并打开 |
+| Astrocrop Grows People | 实测打开 Forum 的培育人员主题，下载并打开四份附件，也阅读了合成肉新闻。复查 Quests 已完成。各附件是否必需尚待单独验证 |
+| Neuroscreen Leak | 实测打开 Forum 的 RepEnt 操作员主题，下载并打开两张脑图。重新加载原页后，Quests 显示完成 |
 | The Peak of Demand | 先推进 Private Matters 的 Chuck 会话；连 D4RK 后在剧情站完成对应对话 |
 | Orbit-12 | 新闻；`RM7-E1L3` 的 Arkwright/Ward 日志和 `RM7-N2ECP` 的 Ward/Holoscene 日志，全部打开 |
 | Naked Party | 新闻；`RM7-W3NCP` 的 `LINDSTROM_KELLER_SOFT_ECLIPSE_CHAT.log` |
