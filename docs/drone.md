@@ -28,7 +28,7 @@
 
 此前在下一批 Home 委托刷新后再次进入游戏，装配仍为 2/15，第三阶段显示 `Locked Stage`，当时未发现 Chris 的回复选项，因此保留 10,000 CR 未交付。2026-11-30 复查的社区归档记录了付款后解锁个人日志第 6 条及后续许可证对话；当时两项仍待实测。[社区 Chris 对话归档](https://github.com/3ncy/cor3/blob/main/Messenger/Christopher%20Tong/README.md#L71-L95)
 
-2026-12-01 再次打开 Chris 私聊，检查报价下方的末尾回复。连续选择两条回复后，提示要求通过无人机页面支付材料保证金，装配进入 3/15，`Seed Funding` 出现 10,000 CR 的 `Turn In`。确认转账后余额按该金额减少，Chris 发来许可证说明。完成其回复后，提示到 `RM7-A2ES` 查找 `TRN_OPERATOR_L3.JJQV`。实测通过已有的 `Task Access` 进入 Files，文件此时已出现并可下载；其解密及后续交付尚未验证。此前未发现回复不等于必须等待新计时，先重开对话并检查末尾。个人日志第 6 条是否解锁仍待单独核对。
+2026-12-01 再次打开 Chris 私聊，检查报价下方的末尾回复。连续选择两条回复后，提示要求通过无人机页面支付材料保证金，装配进入 3/15，`Seed Funding` 出现 10,000 CR 的 `Turn In`。确认转账后余额按该金额减少，Chris 发来许可证说明。完成其回复后，提示到 `RM7-A2ES` 查找 `TRN_OPERATOR_L3.JJQV`。实测通过已有的 `Task Access` 进入 Files，文件此时已出现并可下载；解密及后续交付见[许可证谜题](#license-puzzle-preparation)。此前未发现回复不等于必须等待新计时，先重开对话并检查末尾。个人日志第 6 条是否解锁仍待单独核对。
 
 ## Assembly stages
 
@@ -36,8 +36,8 @@
 | --- | --- | --- |
 | 01 FARLINE Universal Crimper | 工具一把或 27,000 CR；另付 Chris 债务 30,000 CR，交剧情文档 | 蓝图/Viibot 文档要先打开，完毕回 Chris |
 | 02 Workshop Selection | CUU 40,000 CR，或 Hangar 15,000 CR | Hangar 实测约 20 小时，结束后找 Chris。CUU 约 4 小时是社区记录 |
-| 03 Seed Funding | Chris 实测报价 10,000 CR | 付款入口待开放，付款后核对新对话和第四阶段 |
-| 04 Forged Drone License | `RM7-A2ES` 下载 `TRN_OPERATOR_L3.JJQV`，解密后回传处理结果 | `.JJQV` 套件、目标访问、矩形分区小游戏和审批等待 |
+| 03 Seed Funding | Chris 实测报价 10,000 CR | 补完 Chris 末尾回复后开放付款，付款后继续许可证对话 |
+| 04 Forged Drone License | `RM7-A2ES` 下载 `TRN_OPERATOR_L3.JJQV`，解密后回传处理结果 | 实测已有 Task Access 可完成下载和上传；分区解密后提交申请，约 15 秒处理完再领取 |
 | 05 Worker Clothing | 帽子 3 + 靴子 3 或 23,000 CR；两种能量棒各 3 或 47,000 CR；High-load auxiliary cable 2 或 82,000 CR | 小件别提前卖掉，分别核对三项交付 |
 | 06 Superconductor | Nergalium-79-B slab 1 或 63,000 CR；Core tech NIC "Nano" package 1 + Water vial 3 + Artificial milk 3 或 72,000 CR | 纳米组件、水和奶属于一组替代条件 |
 | 07 Shielding Element | Californium-252 slab 1 或 45,000 CR；Holocene Holographic cable 1 或 17,000 CR；Scissors 3 + Scalpel 3 + NPO "Platforma" straps 2 或 94,000 CR | 医疗工具和背包连接带要单独保留 |
@@ -57,6 +57,8 @@
 ## RM7-A2ES access precheck
 
 在 02 阶段实测连通防御 20 的 `RM7-A2ES`，复用已有的 `Task Access` 进入 `Files`。Hangar 倒计时结束后，标有 `NEW` 的任务访问也能打开文件列表，`TRN_OPERATOR_L3.JJQV` 尚未显示。完成 `Seed Funding` 后，先用当前任务访问复查文件与权限，再考虑采购访问工具。
+
+2026-12-01 实测第四阶段沿用已有 Task Access 完成许可证下载与解密后回传，未额外采购访问工具。该结果适用于当时有效的任务权限，其他节点和普通委托仍须分别核对操作入口。
 
 ## Materials to reserve
 
@@ -112,3 +114,7 @@
 社区称第四阶段的 `Disk partition` 是 Shikaku 变体：用不重叠矩形覆盖棋盘，每块包含恰好一个数字且面积等于该数字。开题前先读当前格数、规则、计时和提交方式。
 
 可先根据数值列出矩形候选，利用边界、唯一覆盖和互斥关系逐步排除，求得完整分区后再在界面提交。轮换棋盘要按当轮可见数据求解，不能用他人截图当固定答案；解密后的文件还要回传目标节点并确认任务收件。
+
+一次实测盘面为 13×13、41 个区域，线索面积合计 169。按当轮线索求出分区后，用指针从矩形首格拖到对角格，计数最终从 0/169、0/41 增至 169/169、41/41，游戏显示解密成功。首块反馈曾延迟，需核对计数后再分批继续；求出答案本身不等于游戏接受输入。
+
+实测解密成功后，连 `RM7-A2ES`，通过已有 Task Access 进入 `Files`，用添加文件控件上传解密后的许可证文件。成功提示出现后，在无人机第四阶段点 `Turn In`；游戏提示等待 15 秒，本次倒计时到 100% 后点击领取，装配进入 5/15。接着打开 Chris 对话并发送两条末尾回复，他表示会处理激活。该次没有显示额外审批倒计时。
