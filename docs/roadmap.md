@@ -44,8 +44,8 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 完整的[15 阶段、材料数量、现金替代和预算](drone.md)已经单列。优先提前检查：
 
 1. 实测从 `RM7-W3L4` 取得 `Mantis_Blueprints.vbt`。打开蓝图后交付 ViBOT Documentation。社区也记载 `RM7-W3L3` 有副本。
-2. 第一阶段交工具或付 27,000 CR，再单独付 Chris 的 30,000 CR 债务。走完 Chris 的车间对话后可选 15,000 CR 的 HANGAR 或 40,000 CR 的 CUU。实测租用 Hangar 后约 20 小时，Chris 发来 10,000 CR 的启动资金报价。打开装配页核对[付款入口是否开放](drone.md#seed-funding-lock)。
-3. 第四阶段的 `RM7-A2ES` 访问、`.JJQV` 解密和回传。社区列出的 Porter-triX 需要 **USOL 市场可靠度 3.0**，不能只看 Home 等级。
+2. 第一阶段交工具或付 27,000 CR，再单独付 Chris 的 30,000 CR 债务。走完 Chris 的车间对话后可选 15,000 CR 的 HANGAR 或 40,000 CR 的 CUU。实测租用 Hangar 后约 20 小时，Chris 发来 10,000 CR 的启动资金报价。补完 Chris 的两条末尾回复后，装配进入 3/15，可在 [Seed Funding](drone.md#seed-funding-lock) 交付启动资金并继续许可证对话。
+3. 第四阶段的 `RM7-A2ES` 访问、`.JJQV` 解密和回传。实测付款并完成许可证对话后，已有 Task Access 可下载目标文件；解密和回传仍待验证。社区列出的 Porter-triX 需要 **USOL 市场可靠度 3.0**，不能只看 Home 等级，采购前先核对已有任务访问。
 4. 装配期间保留所需日用品和组件，用等待窗口补材料、做市场委托、提高区域可靠度。
 5. 末段还有总装、测试、登记和首次出勤。付完最后一笔钱不等于 303 已完成，必须核对试飞、维护教学、Quests 和奖励。
 

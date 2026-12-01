@@ -26,7 +26,9 @@
 
 重新进入游戏后，`Quests` 实测显示 `Wings of Mars` 为 18%，装配页仍在第 2/15 阶段。以 `Seed Funding` 卡片上的付款入口判断启动资金能否交付。
 
-下一批 Home 委托刷新后再次进入游戏，装配仍为 2/15，第三阶段显示 `Locked Stage`，Chris 没有新的回复选项。保留 10,000 CR，等游戏出现付款入口再交付。2026-11-30 复查的社区归档记录了付款后解锁个人日志第 6 条及后续许可证对话，两项仍待实测。[社区 Chris 对话归档](https://github.com/3ncy/cor3/blob/main/Messenger/Christopher%20Tong/README.md#L71-L95)
+此前在下一批 Home 委托刷新后再次进入游戏，装配仍为 2/15，第三阶段显示 `Locked Stage`，当时未发现 Chris 的回复选项，因此保留 10,000 CR 未交付。2026-11-30 复查的社区归档记录了付款后解锁个人日志第 6 条及后续许可证对话；当时两项仍待实测。[社区 Chris 对话归档](https://github.com/3ncy/cor3/blob/main/Messenger/Christopher%20Tong/README.md#L71-L95)
+
+2026-12-01 再次打开 Chris 私聊，检查报价下方的末尾回复。连续选择两条回复后，提示要求通过无人机页面支付材料保证金，装配进入 3/15，`Seed Funding` 出现 10,000 CR 的 `Turn In`。确认转账后余额按该金额减少，Chris 发来许可证说明。完成其回复后，提示到 `RM7-A2ES` 查找 `TRN_OPERATOR_L3.JJQV`。实测通过已有的 `Task Access` 进入 Files，文件此时已出现并可下载；其解密及后续交付尚未验证。此前未发现回复不等于必须等待新计时，先重开对话并检查末尾。个人日志第 6 条是否解锁仍待单独核对。
 
 ## Assembly stages
 
