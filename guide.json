@@ -90,6 +90,7 @@
     {"id": "usol-job-rollover", "status": "verified", "path": "docs/market.md", "section": "Regional markets"},
     {"id": "usol-s4l3-paired-jobs", "status": "verified", "path": "docs/market.md", "section": "RM7-S4L3 paired USOL jobs"},
     {"id": "regional-data-upload", "status": "verified", "path": "docs/market.md", "section": "Data Upload"},
+    {"id": "home-data-upload-task-access", "status": "verified", "path": "docs/market.md", "section": "Data Upload"},
     {"id": "hire-reliability", "status": "verified", "path": "docs/market.md", "section": "Hire reliability"},
     {"id": "expedition-settlement", "status": "verified", "path": "docs/market.md", "section": "Expedition settlement"},
     {"id": "expedition-water-burn-kit", "status": "verified", "path": "docs/market.md", "section": "Expedition settlement"},
