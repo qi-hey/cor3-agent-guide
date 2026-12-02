@@ -46,12 +46,12 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 1. 实测从 `RM7-W3L4` 取得 `Mantis_Blueprints.vbt`。打开蓝图后交付 ViBOT Documentation。社区也记载 `RM7-W3L3` 有副本。
 2. 第一阶段交工具或付 27,000 CR，再单独付 Chris 的 30,000 CR 债务。走完 Chris 的车间对话后可选 15,000 CR 的 HANGAR 或 40,000 CR 的 CUU。实测租用 Hangar 后约 20 小时，Chris 发来 10,000 CR 的启动资金报价。补完 Chris 的两条末尾回复后，装配进入 3/15，可在 [Seed Funding](drone.md#seed-funding-lock) 交付启动资金并继续许可证对话。
 3. 第四阶段的 `RM7-A2ES` 访问、`.JJQV` 解密和回传。实测已有 Task Access 可下载目标文件，兼容套件可完成[矩形分区谜题](drone.md#license-puzzle-preparation)，再通过 Files 上传。无人机页提交申请、等待约 15 秒并领取后进入第五阶段，继续完成 Chris 的末尾回复。社区列出的 Porter-triX 需要 **USOL 市场可靠度 3.0**，不能只看 Home 等级；本次沿用任务访问完成全程，未购买该工具。
-4. 装配期间保留所需日用品和组件，用等待窗口补材料、做市场委托、提高区域可靠度。
+4. 第五阶段优先核对两组缺件。历史资料把两种能量棒和辅助电缆都列在 `Skylift Remains`，按[物资来源](drone.md#stage-05-material-sources)核对当前取物报价和实际回程。装配期间保留后续组件，用等待窗口补材料和做市场委托。
 5. 末段还有总装、测试、登记和首次出勤。付完最后一笔钱不等于 303 已完成，必须核对试飞、维护教学、Quests 和奖励。
 
 ## 304 Line to the Ground plan
 
-官方 2026-10-27 公告说明：完成 `Wings of Mars` 后重连，开始此任务。社区 10 月 27 日版步骤为：
+官方 2026-10-27 公告确认完成 `Wings of Mars` 后重连开启本任务。以下步骤来自 2026-12-02 复查的[社区 304 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.uzhgtuq20bax)。
 
 1. 完成 Aurana 的对话，找 Vladimir，再回 Aurana。收到包含五张图片的文件夹后，逐张打开，蓝图会触发 Chris 的对话。
 2. 按当前对话交付通信设备组件。旧资料记载 `Holoscene Holographic processor` 和 `FARLINE Universal Crimper` 各一件；**2026-11-03 官方更新已增加付 CR 代交组件**，先看当前报价再选择，不能因缺掉落直接停住。
@@ -63,6 +63,8 @@ Black Ledger、仓库和新闻支线可以在主线等待时检查。未发现�
 旧攻略要求仓库留空间；2026-10-21 官方已说明满仓不再阻止远征和无人机奖励投递，先检查邮件，避免仅因背包满就认定奖励丢失。手动交付时仍核对物品是否已领取并可选。
 
 ## 305 Herald's Trail plan
+
+以下步骤来自 2026-12-02 复查的[社区 305 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.lfer9h5acvmg)。
 
 1. 按 2026-11-03 官方公告，在 304 完成后重连原标签，查看 `Herald's Trail`。
 2. 查看 Vladimir 的两份文件，各有半张 QR 线索，组合得到游戏内站点 `rh-opsarchive.corie`。
@@ -154,7 +156,7 @@ D-Badger 商品详情提到操作许可。实测使用表中配装可直接完�
 
 ## Sources
 
-以下为本次实际读到的资料，均在 2026-11-28 检索。原攻略正文和截图不随本仓库分发；这里只记录概括后的行动事实。
+路线资料初次检索于 2026-11-28，后续复查日期见对应条目。以下记录概括后的行动步骤。
 
 | 来源 | 用途及限制 |
 | --- | --- |
@@ -163,6 +165,7 @@ D-Badger 商品详情提到操作许可。实测使用表中配装可直接完�
 | [社区游戏提示存档](https://github.com/3ncy/cor3/blob/main/hints.md#15th-july) | 交叉核对 302 交坐标和碎片带搜索的先后顺序，2026-11-29 复查 |
 | [Black Ledger 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.gyzqjjair1gj) | 专家、额外槽、首趟失败和精英路线 |
 | [Wings of Mars 分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.aqzh3cai0sz0) | 15 阶段和物品/CR 替代；忽略下半部“曾误放出、尚未开放”的历史描述 |
+| [远征分节](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.8x0vsg423trq)、[物品归档](https://github.com/3ncy/cor3/blob/main/Expeditions/Items.md) | 第五阶段的历史掉落地点、物品稀有度和初始剧情奖励，2026-12-02 复查 |
 | [社区原始市场归档](https://github.com/3ncy/cor3/blob/main/Market/README.md) | 软件、类型、区域等级和历史价格；不代表实时库存 |
 | [装配阶段归档](https://github.com/3ncy/cor3/blob/main/Expeditions/Personal%20drone%20assembling.md)、[Chris 对话](https://github.com/3ncy/cor3/blob/main/Messenger/Christopher%20Tong/README.md) | 交叉核对 15 阶段、总装约 8 小时和测试约 20 小时；不是本仓库实测 |
 | [官方 2026-07-15 / 3.58.20](https://x.com/cor3corp/status/2077380652043731442) | 302 专用剧情路线 |

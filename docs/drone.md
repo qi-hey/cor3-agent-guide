@@ -58,6 +58,12 @@
 
 第四阶段社区列 `Porter-triX lr8`（USOL 可靠度 3.0，旧价 74,760 CR）作为目标访问工具。先确认节点真实类型、现有任务访问及挑战入口，满足时可省这笔购置。不要因为 Home 已达 5.0 就认为 USOL 的等级也够。
 
+## Stage 05 material sources
+
+2026-12-02 复查社区远征攻略的历史掉落表，`Home Server - Skylift Remains` 一栏列有 `Soylent green bar`（普通）、`Kosmonavt Energy Bar`（稀有）及 `High-load auxillary cable`（史诗，沿用物品拼写）。物品归档另记载初始剧情奖励含一份 `Kosmonavt Energy Bar`，可先查仓库与信箱。两份资料均未提供现行掉率。见[社区远征掉落表](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.8x0vsg423trq)和[远征物品归档](https://github.com/3ncy/cor3/blob/main/Expeditions/Items.md)。
+
+用 Home `Hire` 核对 `Skylift Remains / Item Retrieval` 的实际风险、完整费用和时长，回程后按库存里的实物更新各组缺件。食品与电缆的现金替代是两个独立选项。辅助电缆在第五阶段用两条，第十一阶段另需一条。
+
 ## RM7-A2ES access precheck
 
 在 02 阶段实测连通防御 20 的 `RM7-A2ES`，复用已有的 `Task Access` 进入 `Files`。Hangar 倒计时结束后，标有 `NEW` 的任务访问也能打开文件列表，`TRN_OPERATOR_L3.JJQV` 尚未显示。完成 `Seed Funding` 后，先用当前任务访问复查文件与权限，再考虑采购访问工具。
