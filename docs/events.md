@@ -93,7 +93,7 @@
 | Terra Mater | 实测打开 Forum 的 VELA-7 合成牛排主题后确认完成。见 [Terra Mater](#terra-mater) |
 | Astrocrop Grows People | 实测打开 Forum 的培育人员主题，下载并打开四份附件，也阅读了合成肉新闻。复查 Quests 已完成。各附件是否必需尚待单独验证 |
 | Neuroscreen Leak | 实测打开 Forum 的 RepEnt 操作员主题，下载并打开两张脑图。重新加载原页后，Quests 显示完成 |
-| The Peak of Demand | 先推进 Private Matters 的 Chuck 会话；连 D4RK 后在剧情站完成对应对话 |
+| The Peak of Demand | 实测阅读装备涨价新闻后，在已有的 Chuck 会话中完成涨价话题。见[实测步骤](#the-peak-of-demand) |
 | Orbit-12 | 新闻；`RM7-E1L3` 的 Arkwright/Ward 日志和 `RM7-N2ECP` 的 Ward/Holoscene 日志，全部打开 |
 | Naked Party | 新闻；`RM7-W3NCP` 的 `LINDSTROM_KELLER_SOFT_ECLIPSE_CHAT.log` |
 | 4_PMC | Forum 主题内打开 PMC 站点链接 |
@@ -131,6 +131,12 @@ June 已完成的情况下，在 News 打开「火星各区段价格小幅上扬
 打开 Terra Matter 报道后，任务面板实测显示 50%。在游戏 Messenger 打开 Ozren，查看是否有询问 Terra Matter 的选项。实测依序发送询问、提到独立报道、确认收到解释的三项回复。末尾回复发出时面板为 50%，下一轮复查确认 `DONE`。
 
 社区记录还涉及 `RM7-N2ECP` 的 Ozren 请求文件、`The Peak of Demand` 和 `Orbit-12`。按当轮 Hints、文件列表和实际对话核对这些线索。
+
+## The Peak of Demand
+
+在 `News` 打开标题含「需求的顶点」的装备涨价报道，再到 `Notifications > Quests` 核对。2026-12-03 实测任务显示 50%，提示指向 `RM7-N2ECP` 的 Ozren 剧情文件。当时《私事》已完成，该文件也已存放在游戏桌面。
+
+连接游戏地图的 `D4RK RM7EG`，在游戏 `Browser` 打开已经收藏的 `4D4RK JUMP3RS.net`，从「最近聊天」进入已有的 `ChuckTheFerry` 会话。对话底部显示关于装备涨价新闻的回复选项。点击这一项，等每条新回复出现并继续对话。实测五次回复后，`Quests` 将本任务列为「完成」，`Hints` 清除了对应提示。
 
 ## Terra Mater
 

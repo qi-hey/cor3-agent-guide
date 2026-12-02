@@ -66,7 +66,9 @@
 
 2026-12-02 实测 Binary 的低风险取物成功，预付 798 CR、尾款 1,197 CR。库存检视确认掉落为 `Artificial milk` 和 `Old Abibas beanie`，信箱转移界面的简称分别为 `Milk` 和 `Rag B.`。人造奶可留给第六阶段，针织帽可用于第五阶段的服装组。两种能量棒及辅助电缆仍以历史表为线索。
 
-同日实测 Home 商品搜索 `Soylent`、`Kosmonavt` 和 `auxillary` 均显示 `0/0`。当时的市场分类为 `Hardware`、`Software`、`File` 和 `Access`。打开可用的 Havoc 合同，地点下拉只显示 `Skylift Remains`，目标只显示 `Item Retrieval`。界面报价为低风险、20 分钟、总计 1,995 CR。
+2026-12-03，Binary 再次从同一地点成功回程，预付 798 CR、尾款 1,197 CR。库存检视确认 `Burn kit` 是 `CCS Hydrogel Burn Kit`，可留给第九阶段。另一件 `Cigs` 是 `Pack of old cigarettes "Space monkey"`，该次出售实际收入 387 CR。两趟掉落各有两件，按入库物品更新装配缺件。
+
+2026-12-02 实测 Home 商品搜索 `Soylent`、`Kosmonavt` 和 `auxillary` 均显示 `0/0`。当时的市场分类为 `Hardware`、`Software`、`File` 和 `Access`。打开可用的 Havoc 合同，地点下拉只显示 `Skylift Remains`，目标只显示 `Item Retrieval`。界面报价为低风险、20 分钟、总计 1,995 CR。
 
 挑选雇员时可展开「阅读更多」核对特质。Binary 的 `Marauder` 说明为提高地表地点的战利品品质，`Stable` 说明为降低负面事件几率。实测回程结算后，Binary 处于 `Resting`，雇佣按钮禁用。具体掉落仍按回程入库结果核对。
 
