@@ -216,6 +216,8 @@ Home 的 `RM7-E1L3` 一笔 `Access Acquisition` 上传委托可复用已有 `Tas
 
 实测出售一件 `Water vial` 后，库存移除该物品，市场余额增加 744 CR。需要补足委托押金时，可先确认普通补给的当前报价。
 
+另一次先按[装配材料表](drone.md#materials-to-reserve)核查库存，再在储藏室「检视」中出售三包富余的 `Pack of old cigarettes "Space monkey"`。确认窗每包报价 387 CR，逐件成交后相应物品消失，回到桌面核对总到账 1,161 CR。出售前按当前任务预留所需补给。
+
 ## Transit access
 
 游戏地图提示无路由时，先查对应中转权限。一次购买 `RM7-E1SCP Transit` 的 4 小时 access 花费 575 CR，生效后连接 `RM7-E1SCP`，实际到达 `RM7-S4L4`、`RM7-S4L1` 和 `RM7-S4WCP` 所在区域。在游戏地图上，`855.529.2.12` 可用于继续找出 `RM7-S4L2` 和 `RM7-S4L3`。需要做的内容较集中时再买限时权限，先核对报价和有效时间。
