@@ -64,6 +64,8 @@
 
 用 Home `Hire` 核对 `Skylift Remains / Item Retrieval` 的实际风险、完整费用和时长，回程后按库存里的实物更新各组缺件。食品与电缆的现金替代是两个独立选项。辅助电缆在第五阶段用两条，第十一阶段另需一条。
 
+2026-12-02 实测 Binary 的低风险取物成功，预付 798 CR、尾款 1,197 CR。库存检视确认掉落为 `Artificial milk` 和 `Old Abibas beanie`，信箱转移界面的简称分别为 `Milk` 和 `Rag B.`。人造奶可留给第六阶段，针织帽可用于第五阶段的服装组。两种能量棒及辅助电缆仍以历史表为线索。
+
 ## RM7-A2ES access precheck
 
 在 02 阶段实测连通防御 20 的 `RM7-A2ES`，复用已有的 `Task Access` 进入 `Files`。Hangar 倒计时结束后，标有 `NEW` 的任务访问也能打开文件列表，`TRN_OPERATOR_L3.JJQV` 尚未显示。完成 `Seed Funding` 后，先用当前任务访问复查文件与权限，再考虑采购访问工具。

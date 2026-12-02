@@ -26,6 +26,7 @@
     {"id": "drone-assembly-loading", "status": "verified", "path": "docs/drone.md", "section": "Assembly stages"},
     {"id": "drone-worker-clothing-cash", "status": "verified", "path": "docs/drone.md", "section": "Assembly stages"},
     {"id": "drone-stage-05-material-sources", "status": "unverified", "path": "docs/drone.md", "section": "Stage 05 material sources"},
+    {"id": "skylift-binary-beanie-drop", "status": "verified", "path": "docs/drone.md", "section": "Stage 05 material sources"},
     {"id": "drone-materials", "status": "unverified", "path": "docs/drone.md", "section": "Materials to reserve"},
     {"id": "drone-budget", "status": "unverified", "path": "docs/drone.md", "section": "Budget and choices"},
     {"id": "drone-license-puzzle", "status": "verified", "path": "docs/drone.md", "section": "License puzzle preparation"},
