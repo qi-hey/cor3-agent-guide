@@ -2,6 +2,7 @@
 
 ## 2026-12-02
 
+- 补充地图搜索图标被遮挡时的平移方法，以及尤索尔和 D4RK 区域市场的小箱子入口。
 - 补记 Havoc 一次低风险取物的实际费用，并通过库存检视核实掉落为 `Water Vial` 和 `CCS Hydrogel Burn Kit`。
 - 核实两项论坛支线 `Astrocrop Grows People` 和 `Neuroscreen Leak` 的完成状态，补充附件读取和原页复核步骤。
 - 记录三符文拼图中两个完整候选都匹配悬停轮廓的情况。
