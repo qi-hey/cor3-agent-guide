@@ -84,6 +84,7 @@
     {"id": "regional-data-upload", "status": "verified", "path": "docs/market.md", "section": "Data Upload"},
     {"id": "hire-reliability", "status": "verified", "path": "docs/market.md", "section": "Hire reliability"},
     {"id": "expedition-settlement", "status": "verified", "path": "docs/market.md", "section": "Expedition settlement"},
+    {"id": "expedition-water-burn-kit", "status": "partial", "path": "docs/market.md", "section": "Expedition settlement"},
     {"id": "expedition-zero-timer", "status": "verified", "path": "docs/market.md", "section": "Expedition settlement"},
     {"id": "expedition-repeat-hire", "status": "verified", "path": "docs/market.md", "section": "Repeat hire"},
     {"id": "expedition-partial-success", "status": "verified", "path": "docs/market.md", "section": "Partial success settlement"},
