@@ -228,6 +228,8 @@ Home 的 `RM7-E1L5` 一笔 `Access Grant` 上传委托中，地图侧栏的「�
 
 另一次先按[装配材料表](drone.md#materials-to-reserve)核查库存，再在储藏室「检视」中出售三包富余的 `Pack of old cigarettes "Space monkey"`。确认窗每包报价 387 CR，逐件成交后相应物品消失，回到桌面核对总到账 1,161 CR。出售前按当前任务预留所需补给。
 
+储藏室把人造奶和止痛吸入器分别简称为 `Milk` 和 `Painkill`。选中物品后在「检视」确认全名，先按装配表为第 6 阶段的人造奶和第 8 阶段的止痛吸入器各留三件。一次实测售出一支富余的 `CCS Painkiller inhaler` 和两份富余的 `Artificial milk`，当次分别到账 1,871 CR、1,056 CR、1,056 CR。每次确认出售后核对剩余件数，再按「返回」检查钱包。
+
 ## Transit access
 
 游戏地图提示无路由时，先查对应中转权限。一次购买 `RM7-E1SCP Transit` 的 4 小时 access 花费 575 CR，生效后连接 `RM7-E1SCP`，实际到达 `RM7-S4L4`、`RM7-S4L1` 和 `RM7-S4WCP` 所在区域。在游戏地图上，`855.529.2.12` 可用于继续找出 `RM7-S4L2` 和 `RM7-S4L3`。需要做的内容较集中时再买限时权限，先核对报价和有效时间。

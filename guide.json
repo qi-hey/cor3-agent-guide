@@ -104,6 +104,7 @@
     {"id": "loadout-power", "status": "verified", "path": "docs/market.md", "section": "Loadout and power"},
     {"id": "paid-ice-wall", "status": "verified", "path": "docs/market.md", "section": "Paid ICE WALL"},
     {"id": "stash-sale-quotes", "status": "verified", "path": "docs/market.md", "section": "Stash sale quotes"},
+    {"id": "stash-drone-material-surplus", "status": "verified", "path": "docs/market.md", "section": "Stash sale quotes"},
     {"id": "transit", "status": "verified", "path": "docs/market.md", "section": "Transit access"},
     {"id": "daily-ops", "status": "verified", "path": "docs/market.md", "section": "Daily Ops"},
     {"id": "daily-ops-loading", "status": "verified", "path": "docs/market.md", "section": "Daily Ops"},
