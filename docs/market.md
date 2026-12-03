@@ -52,6 +52,8 @@ Home 的 `RM7-E1L3` 实测在地图侧栏看到简略访问说明，打开 SAI �
 
 该次 `File Elimination` 显示「可完成」时，详情页的「完成」按钮仍为灰色。刷新同一标签，回 Home 委托页重新打开匹配的卡片，按钮变为可用。实测奖励 721 CR、退押金 109 CR，领取后卡片移除，余额增加 830 CR。
 
+`RM7-E1L3` 的一笔 Home `Data Download` 标为 `Access Grant`。实测签约后因地图搜索受阻刷新原页，129 CR 押金的扣款仍在。复用已有 `Task Access`，从 SAI「文件」下载指定文件，再回 Home 领取。实收 856 CR，129 CR 押金全退。
+
 ## Decryption strength check
 
 一次 D4RK 解密委托的签约页显示等级 0、失败扣 141 Market Rep。签约后从 `Downloads` 打开 `EB52X` 文件，分析页才显示加密强度 24。现装 `Cypher+ v1.4` 实测强度 20，解密按钮禁用，委托无法交付。
