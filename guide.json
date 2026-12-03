@@ -82,6 +82,7 @@
     {"id": "305", "status": "unverified", "path": "docs/story.md", "section": "305 Herald's Trail"},
     {"id": "market-jobs", "status": "verified", "path": "docs/market.md", "section": "Market Job"},
     {"id": "active-job-recovery", "status": "verified", "path": "docs/market.md", "section": "Active job recovery"},
+    {"id": "d4rk-map-access-label", "status": "verified", "path": "docs/market.md", "section": "Active job recovery"},
     {"id": "home-task-access-claim-refresh", "status": "verified", "path": "docs/market.md", "section": "Active job recovery"},
     {"id": "home-file-elimination-terms", "status": "verified", "path": "docs/market.md", "section": "Active job recovery"},
     {"id": "home-job-rollover", "status": "verified", "path": "docs/market.md", "section": "Market Job"},
