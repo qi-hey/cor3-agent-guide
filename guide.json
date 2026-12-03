@@ -83,6 +83,7 @@
     {"id": "market-jobs", "status": "verified", "path": "docs/market.md", "section": "Market Job"},
     {"id": "active-job-recovery", "status": "verified", "path": "docs/market.md", "section": "Active job recovery"},
     {"id": "home-task-access-claim-refresh", "status": "verified", "path": "docs/market.md", "section": "Active job recovery"},
+    {"id": "home-file-elimination-terms", "status": "verified", "path": "docs/market.md", "section": "Active job recovery"},
     {"id": "home-job-rollover", "status": "verified", "path": "docs/market.md", "section": "Market Job"},
     {"id": "decryption-strength-check", "status": "verified", "path": "docs/market.md", "section": "Decryption strength check"},
     {"id": "lifetime-earnings-check", "status": "verified", "path": "docs/market.md", "section": "Lifetime earnings check"},
