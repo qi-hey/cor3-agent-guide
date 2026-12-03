@@ -87,6 +87,7 @@
     {"id": "decryption-strength-check", "status": "verified", "path": "docs/market.md", "section": "Decryption strength check"},
     {"id": "lifetime-earnings-check", "status": "verified", "path": "docs/market.md", "section": "Lifetime earnings check"},
     {"id": "regional-markets", "status": "verified", "path": "docs/market.md", "section": "Regional markets"},
+    {"id": "d4rk-data-download-task-access", "status": "verified", "path": "docs/market.md", "section": "Regional markets"},
     {"id": "usol-job-rollover", "status": "verified", "path": "docs/market.md", "section": "Regional markets"},
     {"id": "usol-s4l3-paired-jobs", "status": "verified", "path": "docs/market.md", "section": "RM7-S4L3 paired USOL jobs"},
     {"id": "regional-data-upload", "status": "verified", "path": "docs/market.md", "section": "Data Upload"},
