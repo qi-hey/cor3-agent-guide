@@ -80,7 +80,7 @@
 
 ## News and micro quests
 
-下面是历史事件的查漏清单。对照当前 News、Forum、Hints 和完成状态，并在碎片界面核对领取结果。
+下面是历史事件的查漏清单。对照当前 News、Forum、Hints 和完成状态，并在碎片界面核对领取结果。2026-12-12 复查了[社区指南](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/mobilebasic)的 Echoes of Planetside 章节。实测在无人机尚未完工、提示仍显示「下一步尚不可用」时，打开下列已出现的新闻和论坛主题仍能完成任务。只在面板出现任务名与「完成」后记完成，碎片通知和 CR 收入分开核实。
 
 | 任务 | 社区所列主要触发 |
 | --- | --- |
@@ -94,15 +94,15 @@
 | Astrocrop Grows People | 实测打开 Forum 的培育人员主题，下载并打开四份附件，也阅读了合成肉新闻。复查 Quests 已完成。各附件是否必需尚待单独验证 |
 | Neuroscreen Leak | 实测打开 Forum 的 RepEnt 操作员主题，下载并打开两张脑图。重新加载原页后，Quests 显示完成 |
 | The Peak of Demand | 实测阅读装备涨价新闻后，在已有的 Chuck 会话中完成涨价话题。见[实测步骤](#the-peak-of-demand) |
-| Orbit-12 | 新闻；`RM7-E1L3` 的 Arkwright/Ward 日志和 `RM7-N2ECP` 的 Ward/Holoscene 日志，全部打开 |
-| Naked Party | 新闻；`RM7-W3NCP` 的 `LINDSTROM_KELLER_SOFT_ECLIPSE_CHAT.log` |
-| 4_PMC | Forum 主题内打开 PMC 站点链接 |
-| 72 Hours | 打开相应新闻 |
-| Sector Kids | 打开相应 Forum 主题 |
-| Halcyon-42 | 打开 `Dockside Signal` 新闻 |
-| Our Star Is Dying | 打开相应 Forum 主题 |
-| New Lent | 打开相应新闻 |
-| Strange Order | CORIE 查 Yael Dross，加自己查到的联系人，读表单来源；`RM7-S4L4` 的 `client_list.txt` 和订单清单解密；必要时同页刷新后重开原 Forum |
+| Orbit-12 | 打开讲《轨道12号》女星的新闻，实测至 50%。后续涉及日志，本次未验证 |
+| Naked Party | 打开灶神星环站派对新闻，实测至 33%。后续涉及日志，本次未验证 |
+| 4_PMC | Forum 搜「私人俱乐部又在招人了」，进详情再打开帖内的 PMC 游戏站点，实测完成 |
+| 72 Hours | 打开标题含「无CORIE 72小时」的新闻，实测完成 |
+| Sector Kids | Forum 打开「CORE是不是又在藏什么」，看 `SECTOR KIDS` 标签确认，实测完成 |
+| Halcyon-42 | 打开 `Dockside Signal` 货船飞行员打赢官司的报道，实测完成 |
+| Our Star Is Dying | Forum 打开「我们的恒星正在死去」主题，实测完成 |
+| New Lent | 打开教会发起大斋期的新闻，实测完成 |
+| Strange Order | 打开货运订单帖子，联系 Yael Dross 并看表单，实测至 50%。见[后续条件](#strange-order) |
 | They Are Not There | 打开相应 Forum 主题 |
 | Burnssy Rain | 打开相应新闻 |
 | Mule-9 Confirmed Captured | 打开新闻，再完成 Chris 的新对话 |
@@ -117,6 +117,12 @@
 | Aliens on Mars | 打开相应 Forum 主题 |
 
 社区对 July 归档有“解五份有效文件”和“全解二十份”两种历史表述。本仓库实测可看 `QUEST_RELATED`/`CORRUPTED` 标签并取得 Natalia 档案，优先按[已验证步骤](story.md#july-personnel-backup)和自己的 Hints 操作，避免重复解损坏文件。
+
+## Strange Order
+
+实测打开论坛的「我们公司接到一份奇怪的订单」后，任务进度为 25%。在游戏信使里选 `CORIE 数据库`，输入 `PERSON Yael Dross`。核对货运公司资料，在「添加联系人」使用本角色查询所得的 NPC 编号。收到自动回复后打开 `cooperation_form_DFS.jpg`，确认游戏桌面出现该图。消息里的三个工作日是表单说明。此次没有提交任何外部申请，复查任务面板已到 50%。初读仍为 25% 时先做其他事，稍后复查即可。
+
+后半段只查到社区记录。核对附件信息以及 `RM7-S4L4` 是否已有游戏任务许可，再看客户清单和订单附件。若缺少许可或无法进行文件小游戏，保留进度。正常读完两份文件后，社区建议在同一标签刷新并重新打开原论坛主题，最终状态以任务面板为准。
 
 ## Modest Price Uptick
 
