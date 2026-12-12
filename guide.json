@@ -2,7 +2,7 @@
   "schema_version": 1,
   "game": "COR3",
   "mode": "Deployment",
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-12",
   "entrypoint": "AGENTS.md",
   "entries": [
     {"id": "advance-roadmap", "status": "unverified", "path": "docs/roadmap.md", "section": "Before each run"},
@@ -25,6 +25,9 @@
     {"id": "drone-stages", "status": "partial", "path": "docs/drone.md", "section": "Assembly stages"},
     {"id": "drone-assembly-loading", "status": "verified", "path": "docs/drone.md", "section": "Assembly stages"},
     {"id": "drone-worker-clothing-cash", "status": "verified", "path": "docs/drone.md", "section": "Assembly stages"},
+    {"id": "drone-stage-05-food-cables-cash", "status": "verified", "path": "docs/drone.md", "section": "Assembly stages"},
+    {"id": "drone-stage-06-power-bus", "status": "verified", "path": "docs/drone.md", "section": "Stage 06 power bus"},
+    {"id": "drone-stage-06-materials", "status": "partial", "path": "docs/drone.md", "section": "Stage 06 materials"},
     {"id": "drone-stage-05-material-sources", "status": "unverified", "path": "docs/drone.md", "section": "Stage 05 material sources"},
     {"id": "skylift-binary-beanie-drop", "status": "verified", "path": "docs/drone.md", "section": "Stage 05 material sources"},
     {"id": "skylift-binary-burn-kit-drop", "status": "verified", "path": "docs/drone.md", "section": "Stage 05 material sources"},

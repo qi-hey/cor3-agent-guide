@@ -41,7 +41,7 @@
 | 03 Seed Funding | Chris 实测报价 10,000 CR | 补完 Chris 末尾回复后开放付款，付款后继续许可证对话 |
 | 04 Forged Drone License | `RM7-A2ES` 下载 `TRN_OPERATOR_L3.JJQV`，解密后回传处理结果 | 实测已有 Task Access 可完成下载和上传；分区解密后提交申请，约 15 秒处理完再领取 |
 | 05 Worker Clothing | 帽子 3 + 靴子 3 或 23,000 CR；两种能量棒各 3 或 47,000 CR；High-load auxiliary cable 2 或 82,000 CR | 小件别提前卖掉，分别核对三项交付 |
-| 06 Superconductor | Nergalium-79-B slab 1 或 63,000 CR；Core tech NIC "Nano" package 1 + Water vial 3 + Artificial milk 3 或 72,000 CR | 纳米组件、水和奶属于一组替代条件 |
+| 06 Superconductor | Nergalium-79-B slab 1 或 63,000 CR；Core tech NIC "Nano" package 1 + Water vial 3 + Artificial milk 3 或 72,000 CR；电源总线检查 | 纳米组件、水和奶算一组。材料未齐时可以先做[矩形分区](#stage-06-power-bus) |
 | 07 Shielding Element | Californium-252 slab 1 或 45,000 CR；Holocene Holographic cable 1 或 17,000 CR；Scissors 3 + Scalpel 3 + NPO "Platforma" straps 2 或 94,000 CR | 医疗工具和背包连接带要单独保留 |
 | 08 Electronics | Circuit components 2 或 26,000 CR；Painkiller inhaler 3 + small oxygen inhaler tank 3 或 95,000 CR；METALIFE medical components 2 或 61,000 CR | Circuit components 后面还要两件 |
 | 09 Optical Sensors | Holographic processor 1 + Hydrogel Burn kit 3 或 51,000 CR；Circuit components 2 + Holographic processor 1 或 47,000 CR | 本阶段共需两个处理器，304 另可能用一个 |
@@ -58,6 +58,8 @@
 
 第四阶段社区列 `Porter-triX lr8`（USOL 可靠度 3.0，旧价 74,760 CR）作为目标访问工具。先确认节点真实类型、现有任务访问及挑战入口，满足时可省这笔购置。不要因为 Home 已达 5.0 就认为 USOL 的等级也够。
 
+2026-12-12 实测服装已完成时，在 `Couplinks Provisions` 的 B1 点 `Turn In`，核对弹窗后转账 47,000 CR。两种食品都变为 3/3，交付按钮消失。随后在 `Production Cables` 的 B1 确认 82,000 CR，装配页直接切换到第 6 阶段。
+
 ## Stage 05 material sources
 
 2026-12-02 复查社区远征攻略的历史掉落表，`Home Server - Skylift Remains` 一栏列有 `Soylent green bar`（普通）、`Kosmonavt Energy Bar`（稀有）及 `High-load auxillary cable`（史诗，沿用物品拼写）。物品归档另记载初始剧情奖励含一份 `Kosmonavt Energy Bar`，可先查仓库与信箱。两份资料均未提供现行掉率。见[社区远征掉落表](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.8x0vsg423trq)和[远征物品归档](https://github.com/3ncy/cor3/blob/main/Expeditions/Items.md)。
@@ -71,6 +73,16 @@
 2026-12-02 实测 Home 商品搜索 `Soylent`、`Kosmonavt` 和 `auxillary` 均显示 `0/0`。当时的市场分类为 `Hardware`、`Software`、`File` 和 `Access`。打开可用的 Havoc 合同，地点下拉只显示 `Skylift Remains`，目标只显示 `Item Retrieval`。界面报价为低风险、20 分钟、总计 1,995 CR。
 
 挑选雇员时可展开「阅读更多」核对特质。Binary 的 `Marauder` 说明为提高地表地点的战利品品质，`Stable` 说明为降低负面事件几率。实测回程结算后，Binary 处于 `Resting`，雇佣按钮禁用。具体掉落仍按回程入库结果核对。
+
+## Stage 06 power bus
+
+两组物资还没交时，滚到第六阶段底部就能做 `Power Bus Circuit Check`。点 `Turn In` 会立即进入计时分区题。实测一盘是 6×6、12 个数字。每个矩形只含一个数字，格数等于该数字。用鼠标从一角格的中心拖到对角格的中心，覆盖全部 36 格。看到 `DECRYPTION SUCCESSFUL` 后点「继续」。回装配页检查总线卡上的 `Turn In` 已消失，本次未扣 CR。
+
+## Stage 06 materials
+
+超导体和冷却材料可分组交付。实测第二组的说明提到 `Viibot U-Coolant`，实际计数栏要求 `Water vial` 三瓶。按物品栏核对，先保留水和人造奶。Home 商品搜索 `Nergalium`、`Nano`、`Water` 在本次检查中都返回 0/0。
+
+2026-12-12 查阅[社区远征掉落表](https://docs.google.com/document/d/16-usjgCmiN0MwOE3FmHWpo3PjzU6PIzhiABpRO7GK98/edit?tab=t.8x0vsg423trq)，`Home Server - Skylift Remains` 列出涅尔加金、Nano 和水。此前游戏内取物已带回过水，涅尔加金和 Nano 的本版掉落还需验证。按每趟实际费用和入库结果决定是否继续取物，保留委托押金和远征尾款。
 
 ## RM7-A2ES access precheck
 
